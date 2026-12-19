@@ -1,0 +1,1313 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f5f7f6">
+<meta name="description" content="ROOZ؛ همراه فارسی و شمسی برای یادگیری، عادت‌ها، کارهای روزانه، گزارش‌ها، هدف‌ها و پروفایل‌های مستقل">
+<title>ROOZ | نسخه یکپارچه و توسعه‌یافته</title>
+<style>
+:root{color-scheme:light;--bg:#f5f7f6;--surface:#fff;--surface2:#f8faf9;--ink:#172b2b;--muted:#758583;--line:#e7eeeb;--primary:#287c70;--primaryDark:#1d6259;--mint:#e5f3ee;--peach:#fff0e7;--lav:#efedfb;--yellow:#fff6d9;--rose:#f8edef;--danger:#bd5e60;--shadow:0 12px 35px #1b39330e;--shadowSm:0 5px 18px #1b39330b;--radius:19px;--font:"Vazirmatn","Vazir","B Nazanin",Tahoma,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:hidden}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.75 var(--font);-webkit-font-smoothing:antialiased;overflow-x:hidden}button,input,select,textarea{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #287c7040;outline-offset:2px}
+body.dark{color-scheme:dark;--bg:#111b1b;--surface:#1a2928;--surface2:#213230;--ink:#e7f0ec;--muted:#9aaca5;--line:#30423e;--mint:#203d36;--peach:#49352d;--lav:#36334d;--yellow:#493f27;--rose:#432d34;--shadow:0 12px 35px #0003;--shadowSm:0 5px 18px #0002}
+.app{min-height:100vh;display:grid;grid-template-columns:245px minmax(0,1fr)}.sidebar{background:var(--surface);border-left:1px solid var(--line);padding:24px 17px;height:100vh;position:sticky;top:0;display:flex;flex-direction:column;z-index:15}
+.brand{display:flex;align-items:center;gap:11px;padding:2px 9px 30px}.brand-mark{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;color:#fff;background:linear-gradient(145deg,#348c7e,#1d6259);font-size:21px;font-weight:900;box-shadow:0 7px 17px #287c7030}.brand-name{font-size:20px;font-weight:900;letter-spacing:1px;line-height:1.1}.brand-sub{font-size:10px;color:var(--muted);margin-top:4px}
+.nav-label{font-size:10px;color:#9aa8a2;font-weight:800;padding:0 12px 9px}.nav-list{display:grid;gap:5px}.nav-item{border:0;background:transparent;color:var(--muted);width:100%;text-align:right;border-radius:12px;padding:10px 12px;display:flex;align-items:center;gap:10px;font-size:12px;font-weight:750;transition:.18s}.nav-item:hover{background:var(--surface2);color:var(--primary);transform:translateX(-2px)}.nav-item.active{background:var(--mint);color:var(--primaryDark)}.nav-icon{width:24px;text-align:center;font-size:17px}
+.side-bottom{margin-top:auto}.side-tip{background:var(--surface2);border:1px solid var(--line);border-radius:15px;padding:13px;color:var(--muted);font-size:10px}.side-tip strong{display:block;color:var(--primaryDark);font-size:11px;margin-bottom:4px}body.dark .side-tip strong{color:#a7d4c7}.side-foot{font-size:9px;color:#aab5b0;padding:13px 8px 0}
+.main{min-width:0;max-width:100%;padding:24px clamp(14px,3vw,40px) 48px}.topbar{max-width:1380px;margin:0 auto 22px;display:flex;align-items:center;justify-content:space-between;gap:14px;position:relative}.topbar h1{font-size:21px;margin:0;font-weight:900}.top-sub{color:var(--muted);font-size:10px;margin-top:3px}.top-actions{display:flex;align-items:center;gap:7px}.date-chip,.top-btn,.avatar{height:38px;border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:11px}.date-chip{display:flex;align-items:center;padding:0 11px;font-size:10px;white-space:nowrap}.top-btn{width:38px;display:grid;place-items:center;font-size:17px;position:relative;transition:.2s}.top-btn:hover{color:var(--primary);border-color:#b9d5ce;background:var(--mint)}.avatar{width:38px;border:0;background:var(--mint);color:var(--primary);font-weight:900}.badge-count{position:absolute;top:-5px;left:-5px;min-width:17px;height:17px;border-radius:20px;background:#c66c64;color:#fff;font-size:9px;display:grid;place-items:center;padding:0 4px;border:2px solid var(--surface)}
+#viewRoot{max-width:1380px;margin:0 auto;min-width:0}.intro{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:0 0 17px}.intro h2{font-size:19px;margin:0 0 3px;font-weight:900}.intro p{font-size:10px;color:var(--muted);margin:0}
+.btn{border:1px solid transparent;border-radius:11px;padding:9px 13px;display:inline-flex;align-items:center;justify-content:center;gap:7px;font-size:10px;font-weight:850;white-space:nowrap;transition:.18s}.btn:hover{transform:translateY(-1px)}.primary{background:var(--primary);color:#fff;box-shadow:0 6px 15px #287c7020}.primary:hover{background:var(--primaryDark)}.soft{background:var(--mint);color:var(--primaryDark)}.outline{background:var(--surface);border-color:var(--line);color:var(--muted)}.danger{background:var(--rose);color:var(--danger)}.sm{padding:6px 9px;border-radius:9px;font-size:9px}.icon-btn{border:0;background:transparent;color:#8c9a95;border-radius:8px;padding:5px 7px;flex-shrink:0}.icon-btn:hover{background:var(--surface2);color:var(--ink)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadowSm);min-width:0;max-width:100%;overflow:hidden}.panel-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:13px}.panel-head h3{margin:0;font-size:12px;font-weight:900}.panel-head p{margin:3px 0 0;color:var(--muted);font-size:9px}.eyebrow{font-size:9px;color:var(--primary);font-weight:900}.muted{color:var(--muted)}.tiny{font-size:9px}.empty{text-align:center;color:var(--muted);font-size:10px;padding:16px 8px}.empty-icon{font-size:26px;margin-bottom:5px}.form-actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.hero{background:linear-gradient(112deg,#1d6259,#287c70 58%,#459b87);color:#fff;border-radius:22px;padding:23px 25px;display:flex;justify-content:space-between;align-items:center;gap:18px;position:relative;overflow:hidden;margin-bottom:15px;box-shadow:0 15px 35px #287c7020}.hero:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #ffffff20;border-radius:50%;left:-80px;top:-145px;box-shadow:0 0 0 28px #ffffff08,0 0 0 58px #ffffff06}.hero-copy,.hero-side{position:relative;z-index:1}.hero .eyebrow{color:#c5e5dc}.hero h2{font-size:clamp(19px,2.4vw,26px);margin:6px 0 4px;font-weight:900}.hero p{margin:0;color:#d9eee8;font-size:10px;max-width:570px}.hero-date{color:#d5eee7;font-size:9px;margin-top:11px}.hero-side{display:flex;align-items:center;gap:15px;white-space:nowrap}.streak-number{font-size:37px;line-height:1;font-weight:900}.streak-caption{font-size:9px;color:#d5eee7;margin-top:6px}.hero-divider{height:42px;width:1px;background:#ffffff35}.hero-level strong{display:block;font-size:15px}.hero-level small{font-size:9px;color:#d5eee7}.hero-cta{border:0;border-radius:10px;background:#fff;color:var(--primaryDark);padding:9px 11px;font-size:9px;font-weight:900}
+.nudge-banner{background:var(--yellow);border:1px solid color-mix(in srgb,var(--line) 65%,#d7a66b);border-radius:15px;padding:12px 15px;margin-bottom:14px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.nudge-banner strong{display:block;font-size:10px;color:var(--ink)}.nudge-banner small{display:block;font-size:9px;color:var(--muted)}
+.inapp-alert{max-width:1380px;margin:0 auto 14px;background:linear-gradient(120deg,var(--mint),var(--surface));border:1.5px solid var(--primary);border-radius:15px;padding:12px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;box-shadow:var(--shadow);animation:popIn .25s ease}.inapp-alert[hidden]{display:none!important}.inapp-alert-copy{min-width:0;flex:1}.inapp-alert-copy strong{display:block;font-size:11px;color:var(--ink)}.inapp-alert-copy p{margin:3px 0 0;font-size:9.5px;color:var(--muted);line-height:1.6}@keyframes popIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;margin-bottom:15px}.stat{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px 15px;box-shadow:var(--shadowSm);min-width:0}.stat-top{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:9px}.stat-icon{width:31px;height:31px;border-radius:10px;display:grid;place-items:center;font-size:14px}.green{background:var(--mint);color:var(--primary)}.peach{background:var(--peach);color:#a87554}.lav{background:var(--lav);color:#7771ae}.gold{background:var(--yellow);color:#a77b32}.stat-value{font-size:22px;font-weight:900;margin-top:7px;line-height:1.2}.stat-foot{font-size:8px;color:#9aa7a3;margin-top:5px}
+.dashboard-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(275px,.85fr);gap:14px;margin-bottom:14px;align-items:start}.stack{display:grid;gap:14px;min-width:0}.progress-row{display:flex;align-items:center;gap:14px}.ring{--progress:0;width:90px;height:90px;border-radius:50%;background:conic-gradient(var(--primary) calc(var(--progress)*1%),#edf2ef 0);display:grid;place-items:center;flex:none;position:relative}.ring:before{content:"";position:absolute;inset:8px;border-radius:50%;background:var(--surface)}.ring-content{position:relative;text-align:center;font-size:19px;font-weight:900;line-height:1.2}.ring-content small{display:block;font-size:8px;color:var(--muted);font-weight:500}.progress-info{flex:1;min-width:0}.progress-info strong{display:block;font-size:11px}.progress-info p{margin:4px 0 9px;color:var(--muted);font-size:9px}.bar{height:7px;background:var(--surface2);border-radius:20px;overflow:hidden}.bar span{display:block;height:100%;background:linear-gradient(90deg,#287c70,#69b59d);border-radius:20px;transition:width .3s}
+.week-chart{display:flex;align-items:flex-end;justify-content:space-between;gap:8px;height:124px;padding:8px 3px 0}.week-day{flex:1;display:flex;flex-direction:column;align-items:center;gap:5px;height:100%;justify-content:flex-end;min-width:0}.week-bar-wrap{height:84px;width:100%;display:flex;align-items:flex-end;justify-content:center}.week-bar{width:min(26px,72%);min-height:3px;border-radius:8px 8px 3px 3px;background:#d9eee6;transition:height .3s}.week-bar.today{background:var(--primary)}body.dark .week-bar{background:#36564d}.week-day small,.week-day b{font-size:8px;color:var(--muted)}
+.routine-list,.task-list,.resource-list{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;min-width:0;max-width:100%}.routine-row{display:flex;align-items:center;gap:9px;padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--surface);min-width:0;max-width:100%}.routine-row.done{background:var(--surface2)}.check{appearance:none;width:21px;height:21px;border:1.5px solid #cbd8d2;border-radius:7px;background:var(--surface);flex:none;position:relative;margin:0;cursor:pointer}.check:checked{background:var(--primary);border-color:var(--primary)}.check:checked:after{content:"✓";position:absolute;color:#fff;font-size:13px;font-weight:900;inset:-2px 0 0;text-align:center}.routine-copy{flex:1 1 0%;min-width:0}.routine-copy strong{font-size:10px;display:block;white-space:normal;overflow-wrap:anywhere;word-break:break-word;line-height:1.55}.routine-copy small{color:var(--muted);font-size:8.5px;display:block;overflow-wrap:anywhere;line-height:1.5;margin-top:2px}.routine-row.done .routine-copy strong{color:#91a19b;text-decoration:line-through}.row-actions{display:flex;align-items:center;gap:3px;flex-shrink:0}.time-tag{font-size:8px;color:var(--muted);background:var(--surface2);padding:4px 7px;border-radius:7px;white-space:nowrap;flex-shrink:0}.task-item{display:flex;align-items:center;gap:8px;min-width:0}.task-dot{width:7px;height:7px;background:#d7a66b;border-radius:50%;flex:none}.task-copy{flex:1;min-width:0}.task-copy strong{display:block;font-size:9.5px;overflow-wrap:anywhere}.task-copy small{display:block;color:var(--muted);font-size:8px;overflow-wrap:anywhere}
+.daily-quick-form{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:7px;margin-bottom:10px;align-items:center}.daily-quick-form input[type="text"]{width:100%;min-width:0;border:1px solid var(--line);background:var(--surface2);border-radius:9px;padding:8px 10px;color:var(--ink);font-size:10px}.daily-quick-form input[type="time"]{width:98px;min-width:0;border:1px solid var(--line);background:var(--surface2);border-radius:9px;padding:7px 8px;color:var(--ink);font-size:9px}.daily-eval{padding:9px 11px;border-radius:10px;background:var(--mint);color:var(--primaryDark);font-size:9px;margin-top:10px;line-height:1.8}body.dark .daily-eval{color:#bfe3d7}.pill-soft{display:inline-flex;padding:2px 7px;border-radius:20px;background:var(--lav);color:#5c5591;font-size:7.5px;white-space:nowrap;flex-shrink:0}body.dark .pill-soft{color:#cfc9ff}
+.bottom-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.note-area{width:100%;min-height:83px;border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--surface2);color:var(--ink);resize:vertical;font-size:10px}.journal-footer{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px}
+.form-panel{background:var(--surface2);border:1px solid var(--line);border-radius:15px;padding:16px;margin-bottom:14px}.form-panel[hidden]{display:none!important}.form-title{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}.form-title h3{margin:0;font-size:12px}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.field{display:grid;gap:4px;min-width:0}.field.full{grid-column:1/-1}.field label{font-size:9px;color:var(--muted);font-weight:800}.field input,.field select,.field textarea{width:100%;min-width:0;border:1px solid var(--line);background:var(--surface);border-radius:9px;padding:9px 10px;color:var(--ink);font-size:10px;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:#7bb6a5;box-shadow:0 0 0 3px #287c7014}.field textarea{resize:vertical;min-height:58px}.field-hint{font-size:8px;color:var(--muted)}.days-picker{display:flex;flex-wrap:wrap;gap:6px}.day-option{position:relative}.day-option input{position:absolute;opacity:0}.day-option span{display:block;padding:6px 9px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--muted);font-size:9px;cursor:pointer}.day-option input:checked+span{background:var(--mint);border-color:#b8d5d0;color:var(--primaryDark);font-weight:800}
+.resource-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.resource-card{background:var(--surface);border:1px solid var(--line);border-radius:15px;padding:14px;box-shadow:var(--shadowSm);min-width:0}.resource-head{display:flex;justify-content:space-between;gap:9px;align-items:flex-start}.resource-identity{display:flex;gap:9px;align-items:center;min-width:0}.resource-icon{width:35px;height:35px;border-radius:10px;background:var(--lav);display:grid;place-items:center;font-size:15px;flex:none}.resource-title{min-width:0}.resource-title strong{display:block;font-size:10px;overflow-wrap:anywhere}.resource-title small{display:block;color:var(--muted);font-size:8px}.resource-actions{display:flex;gap:1px}.resource-progress{margin-top:12px}.resource-progress-top{display:flex;justify-content:space-between;font-size:8px;color:var(--muted);margin-bottom:5px}.resource-progress-top strong{color:var(--primary)}.resource-foot{display:flex;justify-content:space-between;align-items:center;gap:7px;flex-wrap:wrap;margin-top:9px;color:var(--muted);font-size:8px}.resource-note{font-size:8px;color:var(--muted);border-top:1px solid var(--line);padding-top:7px;margin:7px 0 0}
+.routine-manage{display:grid;gap:8px;min-width:0}.manage-row{display:flex;align-items:center;gap:10px;padding:11px;border:1px solid var(--line);border-radius:12px;background:var(--surface);min-width:0}.routine-symbol{width:33px;height:33px;border-radius:10px;background:var(--peach);display:grid;place-items:center;flex:none}.manage-row .routine-copy{flex:1;min-width:0}.routine-tools{display:flex;gap:2px;flex-shrink:0}.history-strip{display:flex;gap:3px;margin-top:6px}.history-day{flex:1;min-width:0;text-align:center}.history-dot{width:18px;height:18px;margin:0 auto 2px;border-radius:5px;background:var(--surface2);color:var(--muted);display:grid;place-items:center;font-size:8px}.history-dot.done{background:var(--mint);color:var(--primary)}.history-day span{font-size:7px;color:var(--muted)}
+.insight-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:14px}.insight-stat{padding:14px;background:var(--surface);border:1px solid var(--line);border-radius:14px}.insight-stat span{display:block;color:var(--muted);font-size:8px}.insight-stat strong{display:block;font-size:19px;margin-top:5px}.insight-layout,.settings-layout,.goals-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(270px,.82fr);gap:13px}.progress-resource-row{margin:11px 0}.badge-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.achievement{border:1px solid var(--line);border-radius:11px;padding:9px;display:flex;align-items:center;gap:7px}.achievement.locked{opacity:.42;filter:grayscale(.8)}.achievement-icon{width:29px;height:29px;border-radius:9px;background:var(--yellow);display:grid;place-items:center;flex:none}.achievement strong{display:block;font-size:8px}.achievement small{display:block;color:var(--muted);font-size:7px}
+.notice{padding:11px 12px;background:var(--surface2);border:1px solid var(--line);border-radius:10px;color:var(--muted);font-size:8.5px;line-height:1.9}.notice strong{color:var(--ink)}.notice.warn{background:var(--yellow);border-color:color-mix(in srgb,var(--line) 50%,#d7a66b);color:var(--ink)}
+.calendar-head{display:flex;align-items:center;justify-content:space-between;gap:8px}.calendar-title{font-size:13px;font-weight:900}.calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin-top:13px}.calendar-cell{min-height:58px;border:1px solid var(--line);border-radius:9px;background:var(--surface2);padding:5px 3px;text-align:center;color:var(--ink);font-size:9px;position:relative;transition:.15s}.calendar-cell:not(.weekday):not(.blank):hover{border-color:var(--primary);transform:translateY(-1px)}.calendar-cell.weekday{min-height:auto;border:0;background:transparent;color:var(--muted);font-size:8px;font-weight:900}.calendar-cell.blank{border:0;background:transparent}.calendar-cell.selected{outline:2px solid var(--primary);background:var(--mint)}.calendar-cell.today{border-color:#8ebdb2}.calendar-dots{display:flex;justify-content:center;gap:3px;margin-top:4px}.calendar-dots i{width:5px;height:5px;border-radius:50%;background:var(--primary);display:block}
+.day-modal-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin-bottom:14px}.day-mini-stat{background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:8px 6px;text-align:center}.day-mini-stat small{display:block;font-size:7.5px;color:var(--muted)}.day-mini-stat strong{display:block;font-size:12px;margin-top:2px}
+.day-section{background:var(--surface2);border:1px solid var(--line);border-radius:13px;padding:12px;margin-bottom:11px;min-width:0}.day-section:last-child{margin-bottom:0}.day-section-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px}.day-section-head h4{margin:0;font-size:11px;font-weight:900;display:flex;align-items:center;gap:6px}.status-chip{font-size:7.5px;padding:2px 7px;border-radius:20px;white-space:nowrap;flex-shrink:0}.status-chip.done{background:var(--mint);color:var(--primaryDark)}.status-chip.todo{background:var(--peach);color:#9c6844}body.dark .status-chip.done{color:#b7e5d6}body.dark .status-chip.todo{color:#f0c2a0}
+.goal-card,.challenge-card,.member-card{border:1px solid var(--line);border-radius:12px;padding:11px;background:var(--surface);margin-bottom:8px;min-width:0}.goal-head,.challenge-head,.member-head{display:flex;justify-content:space-between;align-items:center;gap:8px}.goal-card strong,.challenge-card strong,.member-card strong{font-size:9px}.goal-card small,.challenge-card small,.member-card small{color:var(--muted);font-size:8px}.goal-progress{margin-top:7px}.goal-progress-head{display:flex;justify-content:space-between;font-size:8px;color:var(--muted);margin-bottom:4px}.challenge-card .bar{margin:7px 0}.member-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.member-card{margin:0}.member-card input{width:100%;margin-top:6px;padding:7px;border:1px solid var(--line);border-radius:8px;background:var(--surface2);color:var(--ink);font-size:9px}.history-table{width:100%;border-collapse:collapse;font-size:8px}.history-table th,.history-table td{text-align:right;padding:9px 6px;border-bottom:1px solid var(--line)}.history-table th{color:var(--muted);font-weight:700;background:var(--surface2)}.pill{display:inline-flex;padding:3px 7px;border-radius:20px;background:var(--mint);color:var(--primaryDark);font-size:7px;white-space:nowrap}.month-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.month-stat{background:var(--surface2);border-radius:10px;padding:9px}.month-stat small{display:block;color:var(--muted);font-size:7px}.month-stat strong{font-size:14px}
+.setting-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.setting-row:last-child{border-bottom:0}.setting-row strong{display:block;font-size:9px}.setting-row small{display:block;color:var(--muted);font-size:8px}.setting-control{width:120px;flex:none}.setting-control input,.setting-control select{width:100%;border:1px solid var(--line);border-radius:8px;padding:7px;background:var(--surface2);color:var(--ink);font-size:9px}.switch{position:relative;width:40px;height:22px;flex:none}.switch input{position:absolute;opacity:0}.switch span{position:absolute;inset:0;border-radius:20px;background:#dce2e3;transition:.2s;cursor:pointer}.switch span:before{content:"";position:absolute;width:16px;height:16px;top:3px;right:3px;border-radius:50%;background:#fff;box-shadow:0 1px 3px #0002;transition:.2s}.switch input:checked+span{background:var(--primary)}.switch input:checked+span:before{transform:translateX(-18px)}.backup-actions{display:flex;gap:7px;flex-wrap:wrap}.hidden{display:none!important}
+.notification-popover{position:absolute;left:45px;top:47px;width:min(320px,calc(100vw - 28px));z-index:35;background:var(--surface);border:1px solid var(--line);border-radius:15px;box-shadow:var(--shadow);padding:13px}.notification-popover[hidden]{display:none}.notification-popover h3{font-size:11px;margin:0}.notification-popover p{font-size:8px;color:var(--muted);margin:3px 0 9px}.notification-popover .task-list{max-height:240px;overflow:auto}
+.toast{position:fixed;bottom:22px;left:22px;z-index:80;padding:10px 14px;color:#fff;background:#193d36;border-radius:10px;box-shadow:var(--shadow);opacity:0;transform:translateY(10px);pointer-events:none;transition:.22s;font-size:9px;max-width:min(420px,calc(100vw - 25px))}.toast.show{opacity:1;transform:none}.footer{text-align:center;color:#a5b0ab;font-size:8px;padding:22px 0 2px}.mobile-nav{display:none}.modal-backdrop{position:fixed;inset:0;background:#10262285;z-index:60;display:none;align-items:center;justify-content:center;padding:14px}.modal-backdrop.show{display:flex}.modal{background:var(--surface);color:var(--ink);width:min(540px,100%);border-radius:18px;padding:18px;box-shadow:0 25px 80px #10262235;max-height:90vh;overflow-y:auto;overflow-x:hidden}.modal-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:13px;position:sticky;top:-18px;background:var(--surface);padding:6px 0 8px;z-index:2;border-bottom:1px solid var(--line)}.modal-head h3{margin:0;font-size:13px}.close-btn{border:0;background:var(--surface2);border-radius:8px;width:30px;height:30px;color:var(--muted);flex-shrink:0;font-size:16px}
+@media(max-width:1050px){.app{grid-template-columns:215px minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.app{display:block}.sidebar{display:none}.main{padding:18px 12px 92px}.dashboard-grid,.insight-layout,.settings-layout,.goals-layout{grid-template-columns:1fr}.mobile-nav{display:flex;position:fixed;bottom:0;right:0;left:0;background:color-mix(in srgb,var(--surface) 95%,transparent);backdrop-filter:blur(14px);border-top:1px solid var(--line);z-index:25;justify-content:space-between;gap:1px;padding:6px 4px calc(6px + env(safe-area-inset-bottom));overflow-x:auto;scrollbar-width:none}.mobile-nav::-webkit-scrollbar{display:none}.mobile-nav button{border:0;background:transparent;color:var(--muted);display:grid;justify-items:center;gap:1px;font-size:7.5px;padding:5px 3px;border-radius:8px;flex:1 0 44px;min-width:44px;white-space:nowrap}.mobile-nav button span:first-child{font-size:15px}.mobile-nav button.active{color:var(--primary);background:var(--mint);font-weight:900}}
+@media(max-width:570px){.main{padding:14px 10px 92px}.topbar h1{font-size:17px}.top-sub{font-size:8px}.date-chip{display:none}.top-actions{gap:5px}.top-btn,.avatar{width:34px;height:34px}.hero{padding:18px 15px;align-items:flex-start;border-radius:17px;flex-wrap:wrap}.hero h2{font-size:18px}.hero-side{gap:10px;flex-wrap:wrap}.streak-number{font-size:32px}.hero-cta{align-self:flex-end}.stat{padding:11px}.stat-value{font-size:19px}.panel{padding:13px;border-radius:15px}.progress-row{gap:11px}.ring{width:80px;height:80px}.resource-grid{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.bottom-grid{grid-template-columns:1fr}.insight-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.intro{align-items:flex-start;flex-direction:column}.intro>.btn{align-self:stretch}.calendar-grid{gap:3px}.calendar-cell{min-height:46px;font-size:8px;border-radius:7px}.member-grid{grid-template-columns:1fr}.notification-popover{left:0;top:43px}.toast{left:9px;right:9px;bottom:83px;max-width:none;text-align:center}.daily-quick-form{grid-template-columns:minmax(0,1fr) auto}.daily-quick-form input[type="text"]{grid-column:1/-1}.daily-quick-form input[type="time"]{width:100%}.day-modal-summary{grid-template-columns:repeat(2,minmax(0,1fr))}.modal{padding:14px;border-radius:16px}.modal-head{top:-14px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar" aria-label="ناوبری اصلی">
+  <div class="brand"><div class="brand-mark">ر</div><div><div class="brand-name">ROOZ</div><div class="brand-sub">همراه رشد روزانه</div></div></div>
+  <div class="nav-label">فضای شخصی</div>
+  <nav class="nav-list">
+    <button class="nav-item active" data-view="dashboard"><span class="nav-icon">⌂</span>امروز</button>
+    <button class="nav-item" data-view="learning"><span class="nav-icon">📚</span>یادگیری و منابع</button>
+    <button class="nav-item" data-view="routines"><span class="nav-icon">✓</span>روتین‌ها</button>
+    <button class="nav-item" data-view="calendar"><span class="nav-icon">▦</span>تقویم شمسی</button>
+    <button class="nav-item" data-view="insights"><span class="nav-icon">▥</span>آمار و دستاوردها</button>
+    <button class="nav-item" data-view="goals"><span class="nav-icon">◎</span>هدف‌ها و چالش‌ها</button>
+    <button class="nav-item" data-view="together"><span class="nav-icon">♧</span>همراهی دونفره</button>
+    <button class="nav-item" data-view="settings"><span class="nav-icon">⚙</span>تنظیمات</button>
+  </nav>
+  <div class="side-bottom"><div class="side-tip"><strong>🌱 قدم‌های کوچک، تغییرهای بزرگ</strong>قرار نیست هر روز عالی باشی؛ فقط کافیه ادامه بدی.</div><div class="side-foot">نسخهٔ یکپارچه · چندپروفایلی · اطلاعات روی دستگاه شما</div></div>
+</aside>
+<main class="main">
+  <header class="topbar">
+    <div><h1 id="topTitle">نمای کلی امروز</h1><div class="top-sub" id="topSubtitle">یک قدم کوچک، یک پیشرفت واقعی</div></div>
+    <div class="top-actions">
+      <div class="date-chip" id="topDate">امروز</div>
+      <button class="top-btn" id="themeToggle" data-action="toggle-theme" aria-label="تغییر پوسته" title="تغییر حالت روشن و تاریک">☾</button>
+      <button class="top-btn" id="notificationButton" data-action="toggle-notifications" aria-label="اعلان‌ها" title="اعلان‌ها">🔔<span class="badge-count" id="notificationCount" hidden>۰</span></button>
+      <button class="avatar" data-view="settings" aria-label="تنظیمات">ر</button>
+    </div>
+    <div class="notification-popover" id="notificationPopover" hidden><div class="panel-head"><div><h3>یادآوری‌های امروز</h3><p id="notificationSummary">کارهای باقی‌ماندهٔ امروز</p></div><button class="icon-btn" data-action="close-notifications">✕</button></div><div class="task-list" id="notificationList"></div><button class="btn soft sm" data-view="settings" style="width:100%;margin-top:10px">تنظیم یادآورها</button></div>
+  </header>
+  <div class="inapp-alert" id="inAppAlert" hidden role="alert">
+    <div class="inapp-alert-copy"><strong id="inAppAlertTitle">یادآوری</strong><p id="inAppAlertBody"></p></div>
+    <button class="btn soft sm" data-action="dismiss-inapp-alert">متوجه شدم</button>
+  </div>
+  <div id="viewRoot" aria-live="polite"></div>
+  <div class="footer">ساخته‌شده برای روزهای کوچک و پیشرفت‌های ماندگار · ROOZ</div>
+</main>
+</div>
+<nav class="mobile-nav" aria-label="ناوبری موبایل">
+  <button class="active" data-view="dashboard"><span>⌂</span><span>امروز</span></button><button data-view="learning"><span>📚</span><span>یادگیری</span></button><button data-view="routines"><span>✓</span><span>روتین</span></button><button data-view="calendar"><span>▦</span><span>تقویم</span></button><button data-view="insights"><span>▥</span><span>آمار</span></button><button data-view="goals"><span>◎</span><span>هدف‌ها</span></button><button data-view="together"><span>♧</span><span>همراهی</span></button><button data-view="settings"><span>⚙</span><span>تنظیمات</span></button>
+</nav>
+<div class="modal-backdrop" id="studyModal"><div class="modal"><div class="modal-head"><h3>ثبت جلسهٔ یادگیری ✍️</h3><button class="close-btn" data-action="close-study-modal">×</button></div>
+<form id="sessionForm"><div class="form-grid">
+  <div class="field full"><label for="sessionResource">منبع یادگیری</label><select id="sessionResource" name="resourceId" required></select></div>
+  <div class="field"><label id="sessionAmountLabel" for="sessionAmount">مقدار پیشرفت</label><input id="sessionAmount" name="amount" inputmode="decimal" required placeholder="مثلاً ۵"></div>
+  <div class="field"><label for="sessionMinutes">مدت یادگیری (دقیقه)</label><input id="sessionMinutes" name="minutes" inputmode="numeric" required value="۲۵"></div>
+  <div class="field"><label for="sessionDate">تاریخ جلسه (شمسی)</label><input id="sessionDate" name="date" dir="ltr" required></div>
+  <div class="field full"><label for="sessionNote">یادداشت جلسه (اختیاری)</label><input id="sessionNote" name="note" maxlength="160" placeholder="امروز چه چیزی یاد گرفتی؟"></div>
+</div><div class="form-actions"><button class="btn primary">ثبت جلسه</button><button class="btn outline" type="button" data-action="close-study-modal">انصراف</button></div></form></div></div>
+
+<div class="modal-backdrop" id="calendarDayModal"><div class="modal" id="calendarDayModalBody"></div></div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+
+"use strict";
+(() => {
+  const STORAGE_KEY = "rooz_profiles_v3";
+  const $ = (s, root=document) => root.querySelector(s);
+  const $$ = (s, root=document) => Array.from(root.querySelectorAll(s));
+  const clone = value => JSON.parse(JSON.stringify(value));
+  const PROFILE_KEYS = ["resources","sessions","routines","completions","dailyTasks","studyDays","journal","notificationsSent","goals","challenges"];
+  const PROFILE_SETTINGS_DEFAULT = {
+    dailyTargetMinutes:45,
+    weeklyGoalMinutes:300,
+    studyReminderTime:"20:00",
+    incompleteReminderTime:"21:00",
+    notificationsEnabled:false,
+    inAppRemindersEnabled:true,
+    reminderSoundEnabled:true,
+    streakNudgeEnabled:true,
+    streakNudgeIntervalHours:2,
+    streakNudgeStartTime:"10:00",
+    streakNudgeEndTime:"22:00"
+  };
+  const NUDGE_MESSAGES = [
+    "فقط ۱۰ دقیقه هم کافیه! نذار زنجیره‌ی قشنگت امروز قطع شه 🔥",
+    "یک قدم کوچیک بهتر از هیچیه؛ الان بهترین وقته که به هدفت نزدیک‌تر شی 🌱",
+    "تو تا اینجا عالی اومدی! بیا امروز رو هم با یه ثبت کوچیک تیک بزنیم ✨",
+    "لازم نیست همه‌چیز کامل باشه، فقط شروع کن؛ ۵ دقیقه بعد خودت حس خوبش رو می‌بینی 💚",
+    "استریکت منتظر تیک امروز توئه! یه نفس عمیق بکش و چند دقیقه وقت بذار 🚀",
+    "حتی یه مرور کوتاه هم زنجیره‌ات رو زنده نگه می‌داره؛ بزن بریم! 🔥",
+    "آینده‌ی خودت بابت همین چند دقیقه‌ای که الان می‌ذاری ازت ممنون می‌شه 💪",
+    "بیا امروز رو بدون حسرت ببندیم؛ فقط یه قدم کوچیک تا حفظ استمرار 🌟",
+    "سخت‌ترین بخشش همون شروع کردنشه! همین الان بازش کن، بقیش خودش راه می‌افته 🌿",
+    "هر روزی که ادامه می‌دی، داری به خودت ثابت می‌کنی که می‌تونی. الان نوبت امروزه! ⭐"
+  ];
+  const DEFAULT = {
+    resources:[],sessions:[],routines:[],completions:{},dailyTasks:{},studyDays:{},journal:{},notificationsSent:{},goals:[],challenges:[],
+    profiles:[],activeProfileId:null,
+    together:{members:{one:{name:"نفر اول",goal:""},two:{name:"نفر دوم",goal:""}},checkins:[],lastImport:""},
+    settings:{...PROFILE_SETTINGS_DEFAULT,theme:"light"}
+  };
+  const META={
+    dashboard:["نمای کلی امروز","یک قدم کوچک، یک پیشرفت واقعی"],
+    learning:["مسیر یادگیری من","کتاب‌ها، دوره‌ها و هر چیزی که برای رشد انتخاب می‌کنی"],
+    routines:["روتین‌های من","کارهای کوچک و تکرارشونده، پایهٔ تغییرهای بزرگ‌اند"],
+    calendar:["تقویم شمسی","روی هر روز بزن تا جزئیات تفکیک‌شدهٔ آن روز باز شود"],
+    insights:["آمار و دستاوردها","مسیرت را ببین و پیشرفتت را جشن بگیر"],
+    goals:["هدف‌ها و چالش‌ها","برای مسیرت مقصد مشخص کن و قدم‌هایت را پیگیری کن"],
+    together:["همراهی دونفره","پروفایل‌های مستقل، مقایسه و اشتراک‌گذاری پیشرفت"],
+    settings:["تنظیمات و پشتیبان‌گیری","ROOZ را مطابق ریتم زندگی خودت تنظیم کن"]
+  };
+  const TYPES={book:{label:"کتاب",icon:"📖"},language:{label:"کتاب زبان",icon:"文"},course:{label:"دوره",icon:"🎓"},podcast:{label:"پادکست",icon:"🎧"},video:{label:"ویدئو",icon:"▶"},article:{label:"مقاله",icon:"📝"},custom:{label:"منبع دلخواه",icon:"✧"}};
+  const CATS={morning:"صبحگاهی",medication:"دارو و مکمل",skincare:"مراقبت پوست",haircare:"مراقبت مو",exercise:"ورزش و سلامتی",reading:"مطالعه",evening:"شبانه",personal:"کار شخصی",custom:"متفرقه"};
+  const CAT_ICONS={morning:"☀️",medication:"💊",skincare:"🧴",haircare:"🫧",exercise:"🏃",reading:"📖",evening:"🌙",personal:"🌱",custom:"✦"};
+  const DAYS=[{value:6,label:"ش"},{value:0,label:"ی"},{value:1,label:"د"},{value:2,label:"س"},{value:3,label:"چ"},{value:4,label:"پ"},{value:5,label:"ج"}];
+  const OLD_TYPES={"کتاب":"book","کتاب زبان":"language","تمرین زبان":"language","دوره آموزشی":"course","دوره":"course","پادکست":"podcast","ویدئو":"video","مقاله":"article","سایر":"custom"};
+  const OLD_CATS={"دارو و مکمل":"medication","دارو":"medication","پوست":"skincare","مراقبت پوست":"skincare","مو":"haircare","مراقبت مو":"haircare","سلامتی":"exercise","سلامتی و ورزش":"exercise","صبحگاهی":"morning","شبانه":"evening","شخصی":"personal","کار شخصی":"personal","سایر":"custom"};
+  const enDigits = value => String(value??"").replace(/[۰-۹]/g,d=>String("۰۱۲۳۴۵۶۷۸۹".indexOf(d))).replace(/[٠-٩]/g,d=>String("٠١٢٣٤٥٦٧٨٩".indexOf(d)));
+  const fa = value => new Intl.NumberFormat("fa-IR",{maximumFractionDigits:1}).format(Number(value)||0);
+  const esc = value => String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const uid = () => "r"+Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+  const keyOf = (date=new Date()) => `${date.getFullYear()}-${String(date.getMonth()+1).padStart(2,"0")}-${String(date.getDate()).padStart(2,"0")}`;
+  const fromKey = key => {const [y,m,d]=String(key).split("-").map(Number);return new Date(y,m-1,d,12);};
+  const plusDays = (date,n) => {const d=new Date(date.getFullYear(),date.getMonth(),date.getDate(),12);d.setDate(d.getDate()+n);return d;};
+  const today = () => keyOf(new Date());
+  const jParts = date => {
+    const parts=new Intl.DateTimeFormat("en-u-ca-persian-nu-latn",{year:"numeric",month:"numeric",day:"numeric"}).formatToParts(date),out={};
+    parts.forEach(p=>{if(p.type!=="literal")out[p.type]=Number(p.value);});
+    return {year:out.year,month:out.month,day:out.day};
+  };
+  const jDate = (date,opts={}) => new Intl.DateTimeFormat("fa-IR-u-ca-persian",{year:"numeric",month:"long",day:"numeric",...opts}).format(date);
+  const faDigits = value => String(value).replace(/\d/g,d=>"۰۱۲۳۴۵۶۷۸۹"[d]);
+  const jShort = date => {const p=jParts(date);return faDigits(`${p.year}/${String(p.month).padStart(2,"0")}/${String(p.day).padStart(2,"0")}`);};
+  function parseJalali(value){
+    const match=enDigits(value).trim().replace(/[.-]/g,"/").match(/^(\d{4})\/(\d{1,2})\/(\d{1,2})$/);
+    if(!match)return null;
+    const y=+match[1],m=+match[2],d=+match[3];if(m<1||m>12||d<1||d>31)return null;
+    const start=new Date(y+621,2,18,12);
+    for(let i=0;i<380;i++){const candidate=plusDays(start,i),p=jParts(candidate);if(p.year===y&&p.month===m&&p.day===d)return candidate;}
+    return null;
+  }
+  function monthStart(y,m){
+    const start=new Date(y+621,2,18,12);
+    for(let i=0;i<380;i++){const candidate=plusDays(start,i),p=jParts(candidate);if(p.year===y&&p.month===m&&p.day===1)return candidate;}
+    return null;
+  }
+  function monthLength(y,m){
+    const next=monthStart(m===12?y+1:y,m===12?1:m+1),first=monthStart(y,m);
+    return first&&next?Math.round((next-first)/86400000):30;
+  }
+  const pWeekday = date => (date.getDay()+1)%7;
+  const weekStart = date => plusDays(date,-pWeekday(date));
+  const weekDates = () => Array.from({length:7},(_,i)=>plusDays(weekStart(new Date()),i));
+  const timeFa = time => time?String(time).replace(/\d/g,d=>"۰۱۲۳۴۵۶۷۸۹"[d]):"—";
+  const fmtMinutes = mins => {const m=Math.round(Number(mins)||0);if(m<60)return `${fa(m)} دقیقه`;const h=Math.floor(m/60),r=m%60;return r?`${fa(h)} ساعت و ${fa(r)} دقیقه`:`${fa(h)} ساعت`;};
+  const isLocalRestrictedOrigin = () => location.protocol==="file:"||location.protocol==="content:"||(!window.isSecureContext&&location.hostname!=="localhost"&&location.hostname!=="127.0.0.1");
+
+  let audioCtx=null;
+  function unlockAudio(){
+    try{
+      const AC=window.AudioContext||window.webkitAudioContext;
+      if(!AC)return;
+      if(!audioCtx)audioCtx=new AC();
+      if(audioCtx.state==="suspended")audioCtx.resume().catch(()=>{});
+    }catch(e){}
+  }
+  function playReminderChime(){
+    if(state.settings.reminderSoundEnabled===false)return;
+    try{
+      if(navigator.vibrate)navigator.vibrate([180,80,180]);
+    }catch(e){}
+    try{
+      unlockAudio();
+      if(!audioCtx)return;
+      const now=audioCtx.currentTime;
+      [587.33,880].forEach((freq,i)=>{
+        const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();
+        osc.type="sine";osc.frequency.setValueAtTime(freq,now+i*0.16);
+        gain.gain.setValueAtTime(0.001,now+i*0.16);
+        gain.gain.exponentialRampToValueAtTime(0.14,now+i*0.16+0.03);
+        gain.gain.exponentialRampToValueAtTime(0.001,now+i*0.16+0.28);
+        osc.connect(gain);gain.connect(audioCtx.destination);
+        osc.start(now+i*0.16);osc.stop(now+i*0.16+0.3);
+      });
+    }catch(e){}
+  }
+
+  function normalizeDate(value){if(value&&/^\d{4}-\d{2}-\d{2}$/.test(String(value)))return String(value);const d=parseJalali(value);return d?keyOf(d):today();}
+  function normalizeResource(r){
+    const type=TYPES[r.type]?r.type:(OLD_TYPES[r.type]||"custom"),total=Math.max(1,Number(r.total)||1);
+    return {id:r.id||uid(),title:String(r.title||"منبع بدون عنوان"),type,total,unit:String(r.unit||"صفحه"),
+      progress:Math.max(0,Math.min(total,Number(r.progress)||0)),dailyTarget:Math.max(0,Number(r.dailyTarget??r.target)||0),
+      startDate:normalizeDate(r.startDate||r.created||today()),notes:String(r.notes||""),createdAt:r.createdAt||r.created||new Date().toISOString()};
+  }
+  function normalizeRoutine(r){
+    const category=CATS[r.category]?r.category:(OLD_CATS[r.category]||"custom");
+    let days=Array.isArray(r.days)?r.days.map(Number):r.repeat==="weekdays"?[6,0,1,2,3]:r.repeat==="weekend"?[4,5]:[6,0,1,2,3,4,5];
+    return {id:r.id||uid(),title:String(r.title||"روتین بدون عنوان"),category,time:String(r.time||""),days:Array.from(new Set(days.filter(d=>d>=0&&d<=6))),description:String(r.description||r.notes||""),createdAt:r.createdAt||new Date().toISOString()};
+  }
+  function normalizeDailyTask(t){
+    return {id:t.id||uid(),title:String(t.title||"کار روزانه"),time:String(t.time||""),note:String(t.note||""),done:!!t.done,createdAt:t.createdAt||new Date().toISOString()};
+  }
+  function normalizePersonal(input={}){
+    const src=input&&input.data&&typeof input.data==="object"?input.data:(input||{}),s=src.settings||input.settings||{};
+    const resources=Array.isArray(src.resources)?src.resources.map(normalizeResource):[];
+    const sessions=Array.isArray(src.sessions)?src.sessions.map(x=>({id:x.id||uid(),resourceId:x.resourceId||"",resourceTitle:x.resourceTitle||"",resourceUnit:x.resourceUnit||"",date:normalizeDate(x.date),amount:Number(x.amount)||0,unit:String(x.unit||resources.find(r=>r.id===x.resourceId)?.unit||x.resourceUnit||""),minutes:Math.max(0,Number(x.minutes)||0),note:String(x.note||""),createdAt:x.createdAt||new Date().toISOString()})):[];
+    const routines=Array.isArray(src.routines)?src.routines.map(normalizeRoutine):[];
+    const completions={};Object.entries(src.completions||{}).forEach(([k,v])=>completions[normalizeDate(k)]=Array.isArray(v)?v:[]);
+    const dailyTasks={};Object.entries(src.dailyTasks||{}).forEach(([k,v])=>{dailyTasks[normalizeDate(k)]=Array.isArray(v)?v.map(normalizeDailyTask):[];});
+    const journal={...(src.journal||{}),...(src.notes||{})};
+    const studyDays={...(src.studyDays||{})};sessions.forEach(x=>{if(x.amount>0||x.minutes>0)studyDays[x.date]=true;});
+    const goals=Array.isArray(src.goals)?src.goals.map(g=>({id:g.id||uid(),title:String(g.title||""),period:g.period||"هفتگی",target:Math.max(1,Number(g.target)||1),unit:String(g.unit||"دقیقه"),metric:g.metric||(String(g.unit||"").includes("دقیقه")?"minutes":"amount")})):[];
+    const challenges=Array.isArray(src.challenges)?src.challenges.map(c=>({id:c.id||uid(),title:String(c.title||""),duration:Math.max(1,Number(c.duration)||1),startDate:normalizeDate(c.startDate||c.start||today()),notes:String(c.notes||""),checkins:Array.isArray(c.checkins)?c.checkins.map(normalizeDate):[]})):[];
+    return {resources,sessions,routines,completions,dailyTasks,studyDays,journal,notificationsSent:src.notificationsSent||src.notificationSent||{},goals,challenges,
+      settings:{
+        dailyTargetMinutes:Math.max(1,Number(s.dailyTargetMinutes??s.dailyGoal??src.dailyGoal)||45),
+        weeklyGoalMinutes:Math.max(1,Number(s.weeklyGoalMinutes??src.weeklyGoalMinutes)||300),
+        studyReminderTime:s.studyReminderTime||s.studyReminder||"20:00",
+        incompleteReminderTime:s.incompleteReminderTime||"21:00",
+        notificationsEnabled:!!s.notificationsEnabled,
+        inAppRemindersEnabled:s.inAppRemindersEnabled!==undefined?!!s.inAppRemindersEnabled:true,
+        reminderSoundEnabled:s.reminderSoundEnabled!==undefined?!!s.reminderSoundEnabled:true,
+        streakNudgeEnabled:s.streakNudgeEnabled!==undefined?!!s.streakNudgeEnabled:true,
+        streakNudgeIntervalHours:Math.max(1,Math.min(12,Number(s.streakNudgeIntervalHours)||2)),
+        streakNudgeStartTime:s.streakNudgeStartTime||"10:00",
+        streakNudgeEndTime:s.streakNudgeEndTime||"22:00"
+      }};
+  }
+  function normalizeProfile(raw,index=0){
+    const data=normalizePersonal(raw?.data&&typeof raw.data==="object"?raw.data:raw||{});
+    return {...data,id:String(raw?.id||`profile-${index+1}-${uid()}`),name:String(raw?.name||raw?.displayName||`پروفایل ${index+1}`),goal:String(raw?.goal||raw?.mainGoal||""),createdAt:raw?.createdAt||new Date().toISOString(),lastImportedAt:raw?.lastImportedAt||""};
+  }
+  function emptyPersonal(){return {...normalizePersonal({}),settings:{...PROFILE_SETTINGS_DEFAULT}};}
+  function normalizeTogether(t={}){
+    const base=clone(DEFAULT.together),members=t.members||{};
+    return {members:{one:{...base.members.one,...(members.one||{})},two:{...base.members.two,...(members.two||{})}},
+      checkins:Array.isArray(t.checkins)?t.checkins.map(c=>({...c,id:c.id||uid(),member:c.member==="two"?"two":"one",date:normalizeDate(c.date),minutes:Math.max(0,Number(c.minutes)||0),note:String(c.note||"")})):[],lastImport:t.lastImport||""};
+  }
+  function normalizeState(input){
+    let src=input?.data&&typeof input.data==="object"?input.data:(input||{});
+    if(input?.profile?.data&&(!src.profiles||!src.profiles.length)){
+      const p=input.profile;src={...src,profiles:[{...p,...p.data,settings:p.settings||{dailyTargetMinutes:p.dailyTargetMinutes}}],activeProfileId:p.id};
+    }
+    let profiles=[];
+    if(Array.isArray(src.profiles)&&src.profiles.length)profiles=src.profiles.map((p,i)=>normalizeProfile(p,i));
+    else if(Array.isArray(src.members)&&src.members.length)profiles=src.members.map((p,i)=>normalizeProfile(p,i));
+    else profiles=[normalizeProfile({...src,id:src.profileId||src.activeProfileId||"profile-legacy-single",name:src.name||src.together?.members?.one?.name||"پروفایل من",goal:src.goal||src.together?.members?.one?.goal||""},0)];
+    if(!profiles.length)profiles=[normalizeProfile({id:"profile-default",name:"پروفایل من"},0)];
+    const requested=src.activeProfileId||src.activeMemberId||input?.profile?.id||profiles[0].id;
+    const activeProfileId=profiles.some(p=>p.id===requested)?requested:profiles[0].id;
+    const globalSettings={...DEFAULT.settings,theme:(src.settings?.theme==="dark"?"dark":"light")};
+    const together=normalizeTogether(src.together||{});
+    const active=profiles.find(p=>p.id===activeProfileId)||profiles[0];
+    return {...clone(DEFAULT),...clone(active),profiles,activeProfileId,together,settings:{...globalSettings,...active.settings,theme:globalSettings.theme}};
+  }
+  function readStored(key){try{const raw=localStorage.getItem(key);return raw?JSON.parse(raw):null;}catch(e){console.warn("Storage read failed",key,e);return null;}}
+  function loadState(){
+    const current=readStored(STORAGE_KEY);if(current)return normalizeState(current);
+    const oldProfile=readStored("rooz_app_v1"),duo=readStored("rooz_duo_stage2_v1"),merged=readStored("rooz_merged_v2"),productivity=readStored("rooz_productivity_v1");
+    let base=normalizeState(oldProfile||duo||merged||productivity||DEFAULT);
+    const additional=[oldProfile?null:duo,oldProfile?merged:null,oldProfile?productivity:null].filter(Boolean);
+    additional.forEach(raw=>{
+      const incoming=normalizeState(raw);
+      incoming.profiles.forEach(source=>{
+        let target=base.profiles.find(p=>p.id===source.id)||base.profiles.find(p=>p.name.trim().toLocaleLowerCase("fa")===source.name.trim().toLocaleLowerCase("fa"));
+        if(!target){target=normalizeProfile({...source,id:source.id||`profile-${uid()}`},base.profiles.length);base.profiles.push(target);}
+        else mergeProfileData(target,{data:source});
+      });
+    });
+    if(!base.profiles.length)base=normalizeState(DEFAULT);
+    if(!base.activeProfileId||!base.profiles.some(p=>p.id===base.activeProfileId))base.activeProfileId=base.profiles[0].id;
+    const active=base.profiles.find(p=>p.id===base.activeProfileId)||base.profiles[0];
+    PROFILE_KEYS.forEach(k=>base[k]=clone(active[k]??emptyPersonal()[k]));
+    base.settings={...base.settings,...active.settings,theme:base.settings.theme||"light"};
+    return base;
+  }
+  let state=loadState(),view="dashboard",calendarCursor=jParts(new Date()),selectedDate=today(),toastTimer=null,calendarModalDate=null;
+  const getProfile = id => state.profiles.find(p=>p.id===id);
+  function snapshotActiveProfile(){
+    const p=getProfile(state.activeProfileId);if(!p)return;
+    PROFILE_KEYS.forEach(k=>p[k]=clone(state[k]??emptyPersonal()[k]));
+    p.settings={
+      dailyTargetMinutes:Number(state.settings.dailyTargetMinutes)||45,
+      weeklyGoalMinutes:Number(state.settings.weeklyGoalMinutes)||300,
+      studyReminderTime:state.settings.studyReminderTime||"20:00",
+      incompleteReminderTime:state.settings.incompleteReminderTime||"21:00",
+      notificationsEnabled:!!state.settings.notificationsEnabled,
+      inAppRemindersEnabled:state.settings.inAppRemindersEnabled!==false,
+      reminderSoundEnabled:state.settings.reminderSoundEnabled!==false,
+      streakNudgeEnabled:state.settings.streakNudgeEnabled!==false,
+      streakNudgeIntervalHours:Math.max(1,Math.min(12,Number(state.settings.streakNudgeIntervalHours)||2)),
+      streakNudgeStartTime:state.settings.streakNudgeStartTime||"10:00",
+      streakNudgeEndTime:state.settings.streakNudgeEndTime||"22:00"
+    };
+  }
+  function loadProfile(id){
+    const p=getProfile(id);if(!p)return;
+    PROFILE_KEYS.forEach(k=>state[k]=clone(p[k]??emptyPersonal()[k]));
+    state.settings={...state.settings,...PROFILE_SETTINGS_DEFAULT,...(p.settings||{}),theme:state.settings.theme||"light"};
+  }
+  function save(){
+    try{
+      if(!Array.isArray(state.profiles))state.profiles=[];
+      if(!state.profiles.length){const p={id:`profile-${uid()}`,name:"پروفایل من",goal:"",...emptyPersonal(),createdAt:new Date().toISOString()};state.profiles.push(p);state.activeProfileId=p.id;}
+      if(!state.activeProfileId||!state.profiles.some(p=>p.id===state.activeProfileId))state.activeProfileId=state.profiles[0].id;
+      snapshotActiveProfile();localStorage.setItem(STORAGE_KEY,JSON.stringify(state));
+    }catch(e){console.error("Save failed",e);toast("ذخیره‌سازی انجام نشد؛ فضای مرورگر را بررسی کن.");}
+  }
+  function toast(message,duration=2800){const el=$("#toast");el.textContent=message;el.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("show"),duration);}
+  function showInAppAlert(title,body){
+    $("#inAppAlertTitle").textContent=title;
+    $("#inAppAlertBody").textContent=body;
+    $("#inAppAlert").hidden=false;
+  }
+  function sessionsOn(key){return state.sessions.filter(s=>s.date===key);}
+  function minutesOn(key){return sessionsOn(key).reduce((a,s)=>a+(Number(s.minutes)||0),0);}
+  function allMinutes(){return state.sessions.reduce((a,s)=>a+(Number(s.minutes)||0),0);}
+  function completedIds(key=today()){return Array.isArray(state.completions[key])?state.completions[key]:[];}
+  function isDone(id,key=today()){return completedIds(key).includes(id);}
+  function scheduled(date=new Date()){return state.routines.filter(r=>r.days.includes(date.getDay()));}
+  function dailyTasksOn(key=today()){return Array.isArray(state.dailyTasks?.[key])?state.dailyTasks[key]:[];}
+  function routineStats(key=today()){
+    const list=scheduled(fromKey(key)),done=list.filter(r=>isDone(r.id,key)).length;
+    return {list,done,pct:list.length?Math.round(done/list.length*100):0};
+  }
+  function activePendingChallenges(key=today()){
+    return state.challenges.filter(c=>c.startDate<=key&&c.checkins.length<c.duration&&!c.checkins.includes(key));
+  }
+  function learningDays(){return [...new Set([...state.sessions.filter(s=>s.amount>0||s.minutes>0).map(s=>s.date),...Object.keys(state.studyDays||{}).filter(k=>state.studyDays[k])])].filter(k=>k<=today()).sort();}
+  function streakStats(){
+    const keys=learningDays(),set=new Set(keys);let cursor=today();
+    if(!set.has(cursor)){const y=keyOf(plusDays(new Date(),-1));cursor=set.has(y)?y:null;}
+    let current=0;while(cursor&&set.has(cursor)){current++;cursor=keyOf(plusDays(fromKey(cursor),-1));}
+    let best=0,run=0,prev=null;keys.forEach(k=>{const serial=Math.floor(fromKey(k).getTime()/86400000);run=prev!==null&&serial===prev+1?run+1:1;best=Math.max(best,run);prev=serial;});
+    return {current,best,total:keys.length};
+  }
+  function gameStats(){
+    const dailyBonus=Object.values(state.dailyTasks||{}).reduce((a,list)=>a+(Array.isArray(list)?list.filter(t=>t.done).length*5:0),0);
+    const xp=state.sessions.reduce((a,s)=>a+10+Math.floor((Number(s.minutes)||0)/10)*2,0)+Object.values(state.completions).reduce((a,v)=>a+(Array.isArray(v)?v.length*5:0),0)+dailyBonus;
+    const level=Math.floor(xp/100)+1,stages=["شروع‌کننده","جوینده","پیوسته‌قدم","پیش‌رونده","توانمند","الهام‌بخش"];
+    return {xp,level,stage:stages[Math.min(stages.length-1,Math.floor((level-1)/2))],progress:xp%100};
+  }
+  function weekly(){
+    return weekDates().map(d=>({date:d,key:keyOf(d),minutes:minutesOn(keyOf(d))}));
+  }
+  function totalBetween(start,end){return state.sessions.reduce((a,s)=>a+(s.date>=start&&s.date<=end?(Number(s.minutes)||0):0),0);}
+  function goalRange(period){
+    const now=new Date(),key=today();
+    if(period==="روزانه")return [key,key];
+    if(period==="ماهانه"){const p=jParts(now);return [keyOf(monthStart(p.year,p.month)||now),key];}
+    return [keyOf(weekStart(now)),key];
+  }
+  function goalValue(goal){
+    const [start,end]=goalRange(goal.period);
+    if(goal.metric==="routines")return Object.entries(state.completions).reduce((a,[k,v])=>a+(k>=start&&k<=end?v.length:0),0);
+    if(goal.metric==="sessions")return state.sessions.filter(s=>s.date>=start&&s.date<=end).length;
+    if(goal.metric==="amount")return state.sessions.filter(s=>s.date>=start&&s.date<=end).reduce((a,s)=>a+s.amount,0);
+    return totalBetween(start,end);
+  }
+  function motivation(streak,mins,target){
+    if(mins>=target)return "هدف امروزت را کامل کردی؛ به این استمرار افتخار کن.";
+    if(streak.current>=7)return "یک هفته پیوستگی ساختی؛ آرام و باقدرت ادامه بده.";
+    if(streak.current)return "هر بار که برمی‌گردی، داری به خودت قولت را یادآوری می‌کنی.";
+    return streak.total?"شروع دوباره همیشه ممکن است؛ امروز فقط یک قدم کوچک بردار.":"لازم نیست از همین امروز همه‌چیز تغییر کند؛ فقط شروع کن.";
+  }
+  function evaluateDailyTasks(tasks,rStats){
+    if(!tasks.length)return "";
+    const done=tasks.filter(t=>t.done).length,rem=tasks.length-done;
+    if(rem===0)return "دمت گرم! علاوه بر روتین‌های همیشگی، همهٔ کارهای اضافه‌ی امروز رو هم کامل کردی ✨";
+    if(rStats.list.length&&rStats.pct>=70)return `روتین‌های اصلیت رو عالی پیش بردی! این ${fa(rem)} کارِ اضافه‌برنامه اگر امروز انجام نشن اصلاً اشکالی نداره و روی آمارت اثر منفی نمی‌ذاره؛ می‌تونی هر وقت خواستی بفرستیشون برای فردا 🌿`;
+    return `این ${fa(rem)} مورد کارِ اضافه‌برنامه‌ی امروزن؛ اولویت با روتین‌های اصلیته، اگر به این‌ها نرسیدی هیچ اشکالی نداره و هیچ افتی توی آمارت ثبت نمی‌شه 💚`;
+  }
+  function fmtIcon(type){return TYPES[type]?.icon||"✧";}
+  function renderWeek(){
+    const days=weekly(),max=Math.max(1,...days.map(d=>d.minutes));
+    return `<div class="week-chart">${days.map(d=>`<div class="week-day"><div class="week-bar-wrap"><div class="week-bar ${d.key===today()?"today":""}" style="height:${d.minutes?Math.max(6,d.minutes/max*100):3}%"></div></div><small>${DAYS[pWeekday(d.date)].label}</small><b>${fa(d.minutes)}</b></div>`).join("")}</div>`;
+  }
+  function routineRow(r,dateKey=today()){
+    const done=isDone(r.id,dateKey);
+    return `<div class="routine-row ${done?"done":""}"><input class="check" type="checkbox" data-action="toggle-routine" data-id="${esc(r.id)}" data-date="${esc(dateKey)}" ${done?"checked":""} aria-label="انجام ${esc(r.title)}"><div class="routine-copy"><strong>${esc(r.title)}</strong><small>${esc(CATS[r.category]||"متفرقه")}${r.description?" · "+esc(r.description):""}</small></div><span class="time-tag">${esc(timeFa(r.time))}</span></div>`;
+  }
+  function dailyTaskRow(t,dateKey){
+    return `<div class="routine-row ${t.done?"done":""}">
+      <input class="check" type="checkbox" data-action="toggle-daily-task" data-id="${esc(t.id)}" data-date="${esc(dateKey)}" ${t.done?"checked":""} aria-label="انجام ${esc(t.title)}">
+      <div class="routine-copy"><strong>${esc(t.title)}</strong><small>کار اضافه‌برنامه (بدون فشار روی آمار)${t.note?" · "+esc(t.note):""}</small></div>
+      <div class="row-actions">
+        ${t.time?`<span class="time-tag">${esc(timeFa(t.time))}</span>`:""}
+        ${!t.done?`<button class="icon-btn" title="انتقال به فردا" data-action="move-daily-task-tomorrow" data-id="${esc(t.id)}" data-date="${esc(dateKey)}">↷</button>`:""}
+        <button class="icon-btn" title="حذف" data-action="delete-daily-task" data-id="${esc(t.id)}" data-date="${esc(dateKey)}">✕</button>
+      </div>
+    </div>`;
+  }
+  function resourceMini(r){
+    const pct=Math.min(100,Math.round(r.progress/Math.max(1,r.total)*100));
+    return `<div class="routine-row"><div class="resource-icon">${fmtIcon(r.type)}</div><div class="routine-copy"><strong>${esc(r.title)}</strong><small>${fa(r.progress)} از ${fa(r.total)} ${esc(r.unit)}</small><div class="bar" style="margin-top:5px"><span style="width:${pct}%"></span></div></div><span class="pill">${fa(pct)}٪</span></div>`;
+  }
+  function renderStreakNudgeBanner(){
+    const key=today(),needStudy=sessionsOn(key).length===0,pendingChal=activePendingChallenges(key);
+    if(!needStudy&&!pendingChal.length)return "";
+    const idx=Number(state.notificationsSent[`${key}:nudgeIndex`]||0)%NUDGE_MESSAGES.length;
+    const msg=NUDGE_MESSAGES[idx];
+    const items=[];
+    if(needStudy)items.push("یادگیری امروز");
+    if(pendingChal.length)items.push(`${fa(pendingChal.length)} چالش فعال`);
+    const interval=state.settings.streakNudgeIntervalHours||2;
+    const statusText=state.settings.streakNudgeEnabled?`یادآور دلگرم‌کننده هر ${fa(interval)} ساعت فعال است`:"یادآور دوره‌ای در تنظیمات خاموش است";
+    return `<section class="nudge-banner">
+      <div><strong>🔥 ${esc(msg)}</strong><small>باقی‌مانده برای حفظ استریک: ${esc(items.join(" و "))} · ${esc(statusText)}</small></div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap">${needStudy?`<button class="btn primary sm" data-action="quick-log">ثبت یادگیری</button>`:""}${pendingChal.length?`<button class="btn soft sm" data-view="goals">تیک چالش‌ها</button>`:""}</div>
+    </section>`;
+  }
+  function renderDashboard(){
+    const key=today(),streak=streakStats(),game=gameStats(),mins=minutesOn(key),target=state.settings.dailyTargetMinutes||45,pct=Math.min(100,Math.round(mins/target*100));
+    const stats=routineStats(key),pending=stats.list.filter(r=>!isDone(r.id)).sort((a,b)=>(a.time||"23:59").localeCompare(b.time||"23:59"));
+    const extraTasks=dailyTasksOn(key),extraDone=extraTasks.filter(t=>t.done).length,extraEval=evaluateDailyTasks(extraTasks,stats);
+    const yesterday=keyOf(plusDays(new Date(),-1));
+    const missedRoutines=state.routines.filter(r=>r.days.includes(fromKey(yesterday).getDay())&&!isDone(r.id,yesterday));
+    const missedExtras=dailyTasksOn(yesterday).filter(t=>!t.done);
+    const resources=state.resources.slice(0,3);
+    return `<section class="hero"><div class="hero-copy"><div class="eyebrow">امروز، فرصتی تازه</div><h2>سلام، به روزِ خودت خوش اومدی 🌿</h2><p>${esc(motivation(streak,mins,target))}</p><div class="hero-date">${esc(jDate(new Date(),{weekday:"long",year:"numeric",month:"long",day:"numeric"}))}</div></div>
+      <div class="hero-side"><div><div><span class="streak-number">${fa(streak.current)}</span> 🔥</div><div class="streak-caption">روز زنجیرهٔ یادگیری</div></div><div class="hero-divider"></div><div class="hero-level"><strong>سطح ${fa(game.level)}</strong><small>${esc(game.stage)} · ${fa(game.xp)} XP</small></div><button class="hero-cta" data-action="quick-log">＋ ثبت یادگیری</button></div></section>
+      ${renderStreakNudgeBanner()}
+      <section class="stats">
+        <article class="stat"><div class="stat-top"><span>روزهای یادگیری</span><span class="stat-icon green">✦</span></div><div class="stat-value">${fa(streak.total)}</div><div class="stat-foot">بیشترین زنجیره: ${fa(streak.best)} روز</div></article>
+        <article class="stat"><div class="stat-top"><span>زمان یادگیری امروز</span><span class="stat-icon peach">◷</span></div><div class="stat-value">${fmtMinutes(mins)}</div><div class="stat-foot">هدف روزانه: ${fa(target)} دقیقه</div></article>
+        <article class="stat"><div class="stat-top"><span>تکمیل روتین‌های اصلی</span><span class="stat-icon lav">✓</span></div><div class="stat-value">${fa(stats.done)} از ${fa(stats.list.length)}</div><div class="stat-foot">${fa(stats.pct)}٪ · کارهای اضافه بی‌تأثیرند</div></article>
+        <article class="stat"><div class="stat-top"><span>امتیاز تجربه</span><span class="stat-icon gold">⚡</span></div><div class="stat-value">${fa(game.xp)} XP</div><div class="stat-foot">${fa(100-game.progress)} امتیاز تا سطح بعدی</div></article>
+      </section>
+      <section class="dashboard-grid"><div class="stack">
+        <article class="panel"><div class="panel-head"><div><h3>هدف یادگیری امروز</h3><p>برای حفظ ریتم، امروز کمی برای خودت وقت بگذار.</p></div><button class="btn soft sm" data-view="learning">ثبت مطالعه ←</button></div>
+          <div class="progress-row"><div class="ring" style="--progress:${pct}"><div class="ring-content">${fa(pct)}٪<small>تکمیل هدف</small></div></div><div class="progress-info"><strong>${mins>=target?"هدف امروزت کامل شد! 🎉":mins?"آفرین، ادامه بده!":"هنوز شروع نکردی"}</strong><p>${mins>=target?"همین مقدار هم ارزشمند است؛ به خودت افتخار کن.":`فقط ${fa(Math.max(0,target-mins))} دقیقه تا رسیدن به هدفت باقی مانده.`}</p><div class="bar"><span style="width:${pct}%"></span></div></div></div>
+        </article>
+        <article class="panel"><div class="panel-head"><div><h3>روتین‌های ثابت امروز</h3><p>عادت‌های همیشگی که برای امروز تنظیم شده‌اند</p></div><button class="btn soft sm" data-view="routines">همهٔ روتین‌ها ←</button></div>${stats.list.length?`<div class="routine-list">${stats.list.slice().sort((a,b)=>(a.time||"23:59").localeCompare(b.time||"23:59")).slice(0,6).map(r=>routineRow(r,key)).join("")}</div>`:`<div class="empty">هنوز روتینی برای امروز نساختی.</div>`}</article>
+        <article class="panel"><div class="panel-head"><div><h3>کارهای اضافه‌ی امروز 📝</h3><p>کارهای موردی که علاوه بر روتین اضافه می‌کنی؛ اگر نشدن هم اشکالی نداره!</p></div><span class="pill-soft">${fa(extraDone)} از ${fa(extraTasks.length)}</span></div>
+          <form class="daily-quick-form" data-daily-form="true" data-date="${esc(key)}">
+            <input type="text" name="title" required maxlength="140" placeholder="یک کار اضافه‌برنامه برای امروز بنویس... (مثلاً خرید، تماس، بیرون رفتن)">
+            <input type="time" name="time" title="زمان اختیاری">
+            <button class="btn primary sm">＋ افزودن</button>
+          </form>
+          ${extraTasks.length?`<div class="routine-list">${extraTasks.map(t=>dailyTaskRow(t,key)).join("")}</div><div class="daily-eval">${esc(extraEval)}</div>`:`<div class="empty">کاری اضافه نکرده‌ای. هر کاری علاوه بر روتین‌های همیشگی داشتی اینجا بنویس؛ بدون استرس!</div>`}
+        </article>
+      </div><div class="stack">
+        <article class="panel"><div class="panel-head"><div><h3>ریتم هفتگی یادگیری</h3><p>دقایق مطالعه از شنبه تا جمعه</p></div><span class="pill">این هفته</span></div>${renderWeek()}</article>
+        <article class="panel"><div class="panel-head"><div><h3>یادآوری‌های پیش رو</h3><p>روتین‌های زمان‌بندی‌شدهٔ باقی‌مانده</p></div><span class="eyebrow">${fa(pending.length)} مورد</span></div>${pending.length?`<div class="task-list">${pending.slice(0,5).map(r=>`<div class="task-item"><span class="task-dot"></span><div class="task-copy"><strong>${esc(r.title)}</strong><small>${esc(CATS[r.category]||"روتین")}</small></div><span class="time-tag">${esc(timeFa(r.time))}</span></div>`).join("")}</div>`:`<div class="empty">برای امروز یادآوری انجام‌نشده‌ای باقی نمانده. عالی پیش رفتی!</div>`}</article>
+        <article class="panel"><div class="panel-head"><div><h3>منابع در حال مطالعه</h3><p>ادامهٔ مسیر از همین‌جا</p></div><button class="btn soft sm" data-view="learning">مشاهدهٔ همه ←</button></div>${resources.length?`<div class="resource-list">${resources.map(resourceMini).join("")}</div>`:`<div class="empty">هنوز منبعی اضافه نکرده‌ای.</div>`}</article>
+      </div></section>
+      <section class="bottom-grid"><article class="panel"><div class="panel-head"><div><h3>یادداشت امروز</h3><p>یک فکر، حس یا نکته‌ای که دوست داری ثبت کنی.</p></div><span class="pill">ژورنال روزانه</span></div><form id="journalForm"><textarea class="note-area" name="journal" placeholder="امروز چه چیزی خوب پیش رفت؟ فردا دوست داری چه کاری انجام بدهی؟">${esc(state.journal[key]||"")}</textarea><div class="journal-footer"><span class="tiny muted">یادداشت روی همین دستگاه ذخیره می‌شود.</span><button class="btn primary sm">ذخیرهٔ یادداشت</button></div></form></article>
+      <article class="panel"><div class="panel-head"><div><h3>مرور مهربانانهٔ دیروز</h3><p>کارهای انجام‌نشدهٔ دیروز</p></div><span class="eyebrow">${fa(missedRoutines.length+missedExtras.length)} مورد</span></div>
+        ${(missedRoutines.length||missedExtras.length)?`
+          ${missedRoutines.slice(0,4).map(r=>`<div class="task-item" style="padding:6px 0"><span class="task-dot" style="background:#bd7d83"></span><div class="task-copy"><strong>${esc(r.title)}</strong><small>روتین دیروز · ${esc(timeFa(r.time))}</small></div></div>`).join("")}
+          ${missedExtras.slice(0,4).map(t=>`<div class="task-item" style="padding:6px 0"><span class="task-dot" style="background:#887bd0"></span><div class="task-copy"><strong>${esc(t.title)}</strong><small>اضافه‌برنامهٔ دیروز · انجام نشده و اشکالی نداره 🌱</small></div><button class="btn soft sm" data-action="move-daily-task-today" data-id="${esc(t.id)}" data-date="${esc(yesterday)}">بیار امروز</button><button class="icon-btn" title="رها کردن" data-action="delete-daily-task" data-id="${esc(t.id)}" data-date="${esc(yesterday)}">✕</button></div>`).join("")}
+          <p class="tiny muted" style="margin-top:8px">لازم نیست همه را جبران کنی؛ کارهای اضافه‌برنامه هیچ افتی در آمارت ایجاد نکرده‌اند.</p>
+        `:`<div class="empty">موردی از دیروز برای مرور وجود ندارد. به مسیرت ادامه بده 🌱</div>`}
+      </article></section>`;
+  }
+
+  function renderLearning(){
+    const total=state.resources.reduce((a,r)=>a+r.total,0),progress=state.resources.reduce((a,r)=>a+r.progress,0);
+    return `<div class="intro"><div><h2>کتابخانهٔ یادگیری 📚</h2><p>${fa(state.resources.length)} منبع · ${fa(progress)} از ${fa(total)} واحد تکمیل‌شده</p></div><button class="btn primary" data-action="show-resource-form">＋ افزودن منبع</button></div>
+      <form id="resourceForm" class="form-panel" hidden><div class="form-title"><h3 id="resourceFormTitle">افزودن منبع یادگیری</h3><button type="button" class="icon-btn" data-action="hide-resource-form">✕</button></div>
+        <div class="form-grid">
+          <div class="field"><label>عنوان منبع</label><input name="title" required maxlength="100" placeholder="مثلاً: عادت‌های اتمی"></div>
+          <div class="field"><label>نوع منبع</label><select name="type">${Object.entries(TYPES).map(([k,v])=>`<option value="${k}">${v.label}</option>`).join("")}</select></div>
+          <div class="field"><label>مقدار کل</label><input name="total" inputmode="decimal" required placeholder="مثلاً ۳۲۰"></div>
+          <div class="field"><label>واحد</label><select name="unit"><option>صفحه</option><option>درس</option><option>دقیقه</option><option>قسمت</option><option>جلسه</option></select></div>
+          <div class="field"><label>پیشرفت فعلی</label><input name="progress" inputmode="decimal" value="۰"></div>
+          <div class="field"><label>هدف روزانه (اختیاری)</label><input name="dailyTarget" inputmode="decimal" placeholder="مثلاً ۱۰"></div>
+          <div class="field"><label>تاریخ شروع (شمسی)</label><input name="startDate" dir="ltr" placeholder="۱۴۰۵/۰۹/۲۱"></div>
+          <div class="field full"><label>یادداشت (اختیاری)</label><textarea name="notes" placeholder="هدف یا توضیح کوتاه دربارهٔ این منبع..."></textarea></div>
+        </div><div class="form-actions"><button class="btn primary">ذخیرهٔ منبع</button><button class="btn outline" type="button" data-action="hide-resource-form">انصراف</button></div>
+      </form>
+      <form id="inlineSessionForm" class="form-panel" hidden><div class="form-title"><h3>ثبت جلسهٔ یادگیری</h3><button type="button" class="icon-btn" data-action="hide-inline-session">✕</button></div>
+        <div class="form-grid">
+          <div class="field"><label>منبع یادگیری</label><select name="resourceId">${state.resources.map(r=>`<option value="${esc(r.id)}">${esc(r.title)}</option>`).join("")}</select></div>
+          <div class="field"><label>مقدار یادگیری</label><input name="amount" inputmode="decimal" required placeholder="مثلاً ۱۰"></div>
+          <div class="field"><label>مدت (دقیقه)</label><input name="minutes" inputmode="numeric" value="۲۵"></div>
+          <div class="field"><label>تاریخ جلسه (شمسی)</label><input name="date" dir="ltr" value="${jShort(new Date())}" required></div>
+          <div class="field full"><label>یادداشت</label><input name="note" placeholder="اختیاری"></div>
+        </div><div class="form-actions"><button class="btn primary">ثبت جلسه</button><button class="btn outline" type="button" data-action="hide-inline-session">انصراف</button></div>
+      </form>
+      ${state.resources.length?`<div class="resource-grid">${state.resources.map(renderResourceCard).join("")}</div>`:`<div class="empty"><div class="empty-icon">📖</div><strong>هنوز منبعی اضافه نکردی</strong><p>کتاب، دوره، پادکست یا هر چیزی که دنبال می‌کنی را ثبت کن.</p><button class="btn primary" data-action="show-resource-form">＋ افزودن اولین منبع</button></div>`}
+      <section class="panel" style="margin-top:14px"><div class="panel-head"><div><h3>آخرین جلسه‌های یادگیری</h3><p>ثبت‌های اخیر تو</p></div><span class="pill">${fa(state.sessions.length)} جلسه</span></div>
+      ${state.sessions.length?`<div class="task-list">${state.sessions.slice().sort((a,b)=>(b.createdAt||b.date).localeCompare(a.createdAt||a.date)).slice(0,7).map(s=>{const r=state.resources.find(x=>x.id===s.resourceId);return `<div class="task-item"><span class="task-dot" style="background:var(--primary)"></span><div class="task-copy"><strong>${esc(r?.title||"منبع حذف‌شده")}</strong><small>${esc(jDate(fromKey(s.date),{year:"numeric",month:"short",day:"numeric"}))} · ${fa(s.amount)} ${esc(s.unit)} · ${fa(s.minutes)} دقیقه</small>${s.note?`<small>${esc(s.note)}</small>`:""}</div><button class="icon-btn" data-action="delete-session" data-id="${esc(s.id)}">✕</button></div>`;}).join("")}</div>`:`<div class="empty">هنوز جلسه‌ای ثبت نشده است.</div>`}</section>`;
+  }
+  function renderResourceCard(r){
+    const pct=Math.min(100,Math.round(r.progress/Math.max(1,r.total)*100)),count=state.sessions.filter(s=>s.resourceId===r.id).length;
+    return `<article class="resource-card"><div class="resource-head"><div class="resource-identity"><div class="resource-icon">${TYPES[r.type]?.icon||"✧"}</div><div class="resource-title"><strong>${esc(r.title)}</strong><small>${TYPES[r.type]?.label||"منبع دلخواه"} · شروع ${esc(jDate(fromKey(r.startDate),{year:"numeric",month:"short",day:"numeric"}))}</small></div></div><div class="resource-actions"><button class="icon-btn" data-action="edit-resource" data-id="${esc(r.id)}" aria-label="ویرایش">✎</button><button class="icon-btn" data-action="delete-resource" data-id="${esc(r.id)}" aria-label="حذف">✕</button></div></div>
+      <div class="resource-progress"><div class="resource-progress-top"><span>${fa(r.progress)} از ${fa(r.total)} ${esc(r.unit)}</span><strong>${fa(pct)}٪</strong></div><div class="bar"><span style="width:${pct}%"></span></div></div>
+      <div class="resource-foot"><span>هدف روزانه: ${r.dailyTarget?fa(r.dailyTarget)+" "+esc(r.unit):"تنظیم نشده"}</span><span>${fa(count)} جلسه</span></div>${r.notes?`<p class="resource-note">${esc(r.notes)}</p>`:""}
+      <button class="btn soft sm" style="width:100%;margin-top:11px" data-action="log-session" data-id="${esc(r.id)}">＋ ثبت پیشرفت</button></article>`;
+  }
+  function renderRoutines(){
+    const key=today(),stats=routineStats(key),extraTasks=dailyTasksOn(key),all=state.routines.slice().sort((a,b)=>(a.time||"23:59").localeCompare(b.time||"23:59")),lastDays=Array.from({length:7},(_,i)=>plusDays(new Date(),i-6));
+    return `<div class="intro"><div><h2>عادت‌های کوچک تو ✓</h2><p>امروز ${fa(stats.done)} از ${fa(stats.list.length)} روتین ثابت انجام شده است.</p></div><button class="btn primary" data-action="show-routine-form">＋ افزودن روتین</button></div>
+      <form id="routineForm" class="form-panel" hidden><div class="form-title"><h3 id="routineFormTitle">ساخت روتین جدید</h3><button type="button" class="icon-btn" data-action="hide-routine-form">✕</button></div>
+        <div class="form-grid"><div class="field"><label>عنوان روتین</label><input name="title" required maxlength="80" placeholder="مثلاً: پیاده‌روی صبحگاهی"></div>
+          <div class="field"><label>دسته‌بندی</label><select name="category">${Object.entries(CATS).map(([k,v])=>`<option value="${k}">${v}</option>`).join("")}</select></div>
+          <div class="field"><label>زمان یادآوری</label><input name="time" type="time" value="08:00"></div>
+          <div class="field full"><label>روزهای تکرار</label><div class="days-picker">${DAYS.map(d=>`<label class="day-option"><input type="checkbox" name="days" value="${d.value}" checked><span>${d.label}</span></label>`).join("")}</div><span class="field-hint">روزهای دلخواهت را انتخاب کن؛ می‌توانی فقط بعضی روزهای هفته را فعال کنی.</span></div>
+          <div class="field full"><label>توضیح (اختیاری)</label><textarea name="description" placeholder="یادداشت یا جزئیات کوتاه..."></textarea></div></div>
+        <div class="form-actions"><button class="btn primary">ذخیرهٔ روتین</button><button class="btn outline" type="button" data-action="hide-routine-form">انصراف</button></div>
+      </form>
+      <section class="panel" style="margin-bottom:13px"><div class="panel-head"><div><h3>پیشرفت روتین‌های امروز</h3><p>${esc(jDate(new Date(),{weekday:"long",month:"long",day:"numeric"}))}</p></div><span class="eyebrow">${fa(stats.pct)}٪ تکمیل‌شده</span></div><div class="bar"><span style="width:${stats.pct}%"></span></div>
+      ${stats.list.length?`<div class="routine-list" style="margin-top:12px">${stats.list.slice().sort((a,b)=>(a.time||"23:59").localeCompare(b.time||"23:59")).map(r=>routineRow(r,key)).join("")}</div>`:`<div class="empty" style="margin-top:10px">برای امروز روتینی زمان‌بندی نشده است.</div>`}</section>
+      <section class="panel" style="margin-bottom:13px"><div class="panel-head"><div><h3>کارهای اضافه‌ی امروز (غیرروتین) 📝</h3><p>هر کار اضافه که فقط برای امروزه اینجا اضافه کن؛ انجام نشدنش آمار روتینت رو خراب نمی‌کنه.</p></div><span class="pill-soft">${fa(extraTasks.filter(t=>t.done).length)} از ${fa(extraTasks.length)}</span></div>
+        <form class="daily-quick-form" data-daily-form="true" data-date="${esc(key)}">
+          <input type="text" name="title" required maxlength="140" placeholder="افزودن کار اضافه‌برنامه برای امروز...">
+          <input type="time" name="time" title="زمان اختیاری">
+          <button class="btn primary sm">＋ افزودن</button>
+        </form>
+        ${extraTasks.length?`<div class="routine-list">${extraTasks.map(t=>dailyTaskRow(t,key)).join("")}</div><div class="daily-eval">${esc(evaluateDailyTasks(extraTasks,stats))}</div>`:`<div class="empty">کاری برای امروز اضافه نشده است.</div>`}
+      </section>
+      <section class="panel"><div class="panel-head"><div><h3>همهٔ روتین‌های ثابت</h3><p>برنامهٔ تکرارشونده و سابقهٔ هفت روز اخیر</p></div><span class="pill">${fa(all.length)} روتین</span></div>
+      ${all.length?`<div class="routine-manage">${all.map(r=>{const labels=r.days.length===7?"هر روز":r.days.map(d=>DAYS.find(x=>x.value===d)?.label).join("، ");return `<div class="manage-row"><div class="routine-symbol">${CAT_ICONS[r.category]||"✦"}</div><div class="routine-copy"><strong>${esc(r.title)}</strong><small>${esc(CATS[r.category]||"متفرقه")} · ${esc(timeFa(r.time))} · ${esc(labels)}</small><div class="history-strip">${lastDays.map(d=>`<div class="history-day"><div class="history-dot ${isDone(r.id,keyOf(d))?"done":""}">${isDone(r.id,keyOf(d))?"✓":"·"}</div><span>${DAYS[pWeekday(d)].label}</span></div>`).join("")}</div></div><div class="routine-tools"><button class="icon-btn" data-action="edit-routine" data-id="${esc(r.id)}">✎</button><button class="icon-btn" data-action="delete-routine" data-id="${esc(r.id)}">✕</button></div></div>`;}).join("")}</div>`:`<div class="empty">هنوز روتینی نساختی. از یک کار ساده شروع کن.</div>`}</section>`;
+  }
+  function renderInsights(){
+    const streak=streakStats(),days=weekly(),weekMins=days.reduce((a,d)=>a+d.minutes,0),weekGoal=state.settings.weeklyGoalMinutes||300,weekPct=Math.min(100,Math.round(weekMins/weekGoal*100));
+    const jp=jParts(new Date()),monthSessions=state.sessions.filter(s=>{const p=jParts(fromKey(s.date));return p.year===jp.year&&p.month===jp.month;}),monthDays=new Set(monthSessions.map(s=>s.date)).size,monthMins=monthSessions.reduce((a,s)=>a+s.minutes,0),monthPct=Math.round(monthDays/Math.max(1,jp.day)*100);
+    const routineTotal=Object.values(state.completions).reduce((a,v)=>a+v.length,0),game=gameStats();
+    const weekRoutine=days.reduce((acc,day)=>{const list=scheduled(day.date);acc.total+=list.length;acc.done+=list.filter(r=>isDone(r.id,day.key)).length;return acc;},{total:0,done:0});
+    const weekRoutinePct=weekRoutine.total?Math.round(weekRoutine.done/weekRoutine.total*100):0;
+    const badges=[["🌱","اولین قدم","ثبت اولین جلسه",streak.total>=1],["🔥","هفت روز پیوسته","ساخت زنجیرهٔ ۷ روزه",streak.best>=7],["🏅","یک ماه تلاش","۳۰ روز یادگیری",streak.total>=30],["📚","کتابخانه‌ساز","افزودن ۳ منبع",state.resources.length>=3],["⏳","زمان ارزشمند","ثبت ۱۰ ساعت یادگیری",allMinutes()>=600],["✨","پیشرفت‌دوست","رسیدن به سطح ۵",game.level>=5]];
+    return `<div class="intro"><div><h2>تصویر کلی مسیرت 📊</h2><p>آمار بر اساس جلسه‌های یادگیری و تیک‌های ثبت‌شده محاسبه می‌شود.</p></div></div>
+      <section class="insight-grid"><div class="insight-stat"><span>زمان یادگیری این هفته</span><strong>${fmtMinutes(weekMins)}</strong></div><div class="insight-stat"><span>ثبات یادگیری این ماه</span><strong>${fa(monthPct)}٪</strong></div><div class="insight-stat"><span>روتین‌های تکمیل‌شده</span><strong>${fa(routineTotal)}</strong></div><div class="insight-stat"><span>زنجیرهٔ فعلی</span><strong>${fa(streak.current)} روز</strong></div><div class="insight-stat"><span>طولانی‌ترین زنجیره</span><strong>${fa(streak.best)} روز</strong></div><div class="insight-stat"><span>هدف هفتگی یادگیری</span><strong>${fa(weekPct)}٪</strong></div><div class="insight-stat"><span>تکمیل روتین‌های این هفته</span><strong>${fa(weekRoutinePct)}٪</strong></div></section>
+      <section class="insight-layout"><article class="panel"><div class="panel-head"><div><h3>فعالیت هفتگی</h3><p>دقایق مطالعه از شنبه تا جمعه</p></div><span class="eyebrow">${fa(weekMins)} / ${fa(weekGoal)} دقیقه</span></div>${renderWeek()}<div style="margin-top:12px"><div class="resource-progress-top"><span>پیشرفت هدف هفتگی</span><strong>${fa(weekPct)}٪</strong></div><div class="bar"><span style="width:${weekPct}%"></span></div></div>
+      <div style="margin-top:17px"><div class="panel-head"><div><h3>پیشرفت منابع</h3><p>میزان تکمیل هر مسیر یادگیری</p></div></div>${state.resources.length?state.resources.map(r=>{const pct=Math.min(100,Math.round(r.progress/Math.max(1,r.total)*100));return `<div class="progress-resource-row"><div class="resource-progress-top"><span>${esc(r.title)}</span><strong>${fa(pct)}٪</strong></div><div class="bar"><span style="width:${pct}%"></span></div></div>`;}).join(""):`<div class="empty">با افزودن منبع یادگیری، نمودار پیشرفتت اینجا نمایش داده می‌شود.</div>`}</div>
+      <div class="notice" style="margin-top:13px"><strong>ماه شمسی جاری</strong><br>${fa(monthDays)} روز یادگیری · ${fmtMinutes(monthMins)} زمان یادگیری · ${fa(monthPct)}٪ ثبات تا امروز</div></article>
+      <article class="panel"><div class="panel-head"><div><h3>نشان‌های مسیر</h3><p>دستاوردهایی که با استمرار باز می‌شوند</p></div><span class="eyebrow">${fa(badges.filter(b=>b[3]).length)} از ${fa(badges.length)}</span></div><div class="badge-grid">${badges.map(b=>`<div class="achievement ${b[3]?"":"locked"}"><div class="achievement-icon">${b[0]}</div><div><strong>${b[1]}</strong><small>${b[2]}</small></div></div>`).join("")}</div><div class="notice" style="margin-top:13px"><strong>سطح ${fa(game.level)} · ${esc(game.stage)}</strong><br>برای سطح بعدی ${fa(100-game.progress)} امتیاز دیگر نیاز داری.</div></article></section>
+      <section class="panel" style="margin-top:13px"><div class="panel-head"><div><h3>تاریخچهٔ هفت روز اخیر</h3><p>مرور فعالیت‌های روزانه</p></div></div><div style="overflow-x:auto"><table class="history-table"><thead><tr><th>روز</th><th>زمان یادگیری</th><th>روتین‌های انجام‌شده</th><th>وضعیت</th></tr></thead><tbody>${days.slice().reverse().map(d=>{const n=minutesOn(d.key),done=completedIds(d.key).length;return `<tr><td>${esc(jDate(d.date,{weekday:"long",day:"numeric",month:"long"}))}</td><td>${n?fmtMinutes(n):"—"}</td><td>${fa(done)}</td><td>${n?'<span class="pill">یادگیری ثبت شد</span>':'<span class="muted">بدون ثبت</span>'}</td></tr>`;}).join("")}</tbody></table></div></section>`;
+  }
+
+  function renderCalendar(){
+    const y=calendarCursor.year,m=calendarCursor.month,first=monthStart(y,m),len=monthLength(y,m),offset=pWeekday(first);
+    const headers=["ش","ی","د","س","چ","پ","ج"];let cells=headers.map(x=>`<div class="calendar-cell weekday">${x}</div>`).join("");
+    for(let i=0;i<offset;i++)cells+=`<div class="calendar-cell blank"></div>`;
+    for(let day=1;day<=len;day++){
+      const d=plusDays(first,day-1),k=keyOf(d),study=sessionsOn(k).length>0,routine=completedIds(k).length>0,challenge=state.challenges.some(c=>c.checkins.includes(k)),extra=dailyTasksOn(k).length>0;
+      cells+=`<button class="calendar-cell ${k===selectedDate?"selected":""} ${k===today()?"today":""}" data-calendar-date="${k}">${fa(day)}<span class="calendar-dots">${study?"<i></i>":""}${routine?'<i style="background:#d7a66b"></i>':""}${challenge?'<i style="background:#887bd0"></i>':""}${extra?'<i style="background:#3b9ab2"></i>':""}</span></button>`;
+    }
+    return `<div class="intro"><div><h2>تقویم شمسی 🗓️</h2><p>روی هر روز کلیک کن تا کارها، روتین‌ها، چالش‌ها و یادگیری آن روز به‌صورت تفکیک‌شده باز شود.</p></div><button class="btn soft sm" data-action="calendar-today">مشاهدهٔ امروز</button></div>
+      <section class="panel"><div class="calendar-head"><button class="btn outline sm" data-action="calendar-prev">ماه قبل</button><div class="calendar-title">${esc(jDate(first,{year:"numeric",month:"long"}))}</div><button class="btn outline sm" data-action="calendar-next">ماه بعد</button></div>
+      <div class="calendar-grid">${cells}</div>
+      <div class="notice" style="margin-top:13px"><strong>راهنمای نقطه‌ها:</strong> ● یادگیری &nbsp; <span style="color:#d7a66b">●</span> روتین &nbsp; <span style="color:#887bd0">●</span> چالش &nbsp; <span style="color:#3b9ab2">●</span> کار اضافه‌ی روزانه<br>برای دیدن یا ثبت کارها و روتین‌های هر روز، روی همان روز در تقویم بزن.</div></section>`;
+  }
+
+  function renderCalendarDayModal(key){
+    const date=fromKey(key),sessions=sessionsOn(key),mins=minutesOn(key);
+    const dayRoutines=scheduled(date).slice().sort((a,b)=>(a.time||"23:59").localeCompare(b.time||"23:59"));
+    const doneRoutinesCount=dayRoutines.filter(r=>isDone(r.id,key)).length;
+    const dayChallenges=state.challenges.filter(c=>c.startDate<=key);
+    const doneChallengesCount=dayChallenges.filter(c=>c.checkins.includes(key)).length;
+    const extras=dailyTasksOn(key),doneExtrasCount=extras.filter(t=>t.done).length;
+    const note=state.journal?.[key]||"";
+
+    return `
+      <div class="modal-head">
+        <div>
+          <h3>📅 ${esc(jDate(date,{weekday:"long",year:"numeric",month:"long",day:"numeric"}))}</h3>
+          <div class="tiny muted">${key===today()?"امروز":jShort(date)}</div>
+        </div>
+        <button class="close-btn" data-action="close-calendar-modal" aria-label="بستن">×</button>
+      </div>
+      <div class="day-modal-summary">
+        <div class="day-mini-stat"><small>یادگیری</small><strong>${fmtMinutes(mins)}</strong></div>
+        <div class="day-mini-stat"><small>روتین‌ها</small><strong>${fa(doneRoutinesCount)} از ${fa(dayRoutines.length)}</strong></div>
+        <div class="day-mini-stat"><small>چالش‌ها</small><strong>${fa(doneChallengesCount)} از ${fa(dayChallenges.length)}</strong></div>
+        <div class="day-mini-stat"><small>کارهای اضافه</small><strong>${fa(doneExtrasCount)} از ${fa(extras.length)}</strong></div>
+      </div>
+
+      <section class="day-section">
+        <div class="day-section-head">
+          <h4>✓ روتین‌های این روز</h4>
+          <span class="pill">${fa(doneRoutinesCount)} / ${fa(dayRoutines.length)}</span>
+        </div>
+        ${dayRoutines.length?`<div class="routine-list">${dayRoutines.map(r=>{
+          const done=isDone(r.id,key);
+          return `<div class="routine-row ${done?"done":""}">
+            <input class="check" type="checkbox" data-action="toggle-routine" data-id="${esc(r.id)}" data-date="${esc(key)}" ${done?"checked":""}>
+            <div class="routine-copy"><strong>${esc(r.title)}</strong><small>${esc(CATS[r.category]||"روتین")}${r.time?" · "+esc(timeFa(r.time)):""}</small></div>
+            <span class="status-chip ${done?"done":"todo"}">${done?"انجام شد":"انجام نشده"}</span>
+          </div>`;
+        }).join("")}</div>`:`<div class="tiny muted">روتینی برای این روز هفته برنامه‌ریزی نشده است.</div>`}
+      </section>
+
+      <section class="day-section">
+        <div class="day-section-head">
+          <h4>🌱 چالش‌های این روز</h4>
+          <span class="pill">${fa(doneChallengesCount)} / ${fa(dayChallenges.length)}</span>
+        </div>
+        ${dayChallenges.length?`<div class="routine-list">${dayChallenges.map(c=>{
+          const done=c.checkins.includes(key);
+          return `<div class="routine-row ${done?"done":""}">
+            <input class="check" type="checkbox" data-action="toggle-challenge-date" data-id="${esc(c.id)}" data-date="${esc(key)}" ${done?"checked":""}>
+            <div class="routine-copy"><strong>${esc(c.title)}</strong><small>${fa(c.checkins.length)} از ${fa(c.duration)} روز${c.notes?" · "+esc(c.notes):""}</small></div>
+            <span class="status-chip ${done?"done":"todo"}">${done?"ثبت شده":"ثبت نشده"}</span>
+          </div>`;
+        }).join("")}</div>`:`<div class="tiny muted">چالش فعالی برای این روز وجود ندارد.</div>`}
+      </section>
+
+      <section class="day-section">
+        <div class="day-section-head">
+          <h4>📝 کارهای اضافه‌ی این روز</h4>
+          <span class="pill-soft">${fa(doneExtrasCount)} از ${fa(extras.length)}</span>
+        </div>
+        <form class="daily-quick-form" data-daily-form="true" data-date="${esc(key)}">
+          <input type="text" name="title" required maxlength="140" placeholder="افزودن کار اضافه‌برنامه برای این روز...">
+          <input type="time" name="time" title="زمان اختیاری">
+          <button class="btn primary sm">＋ افزودن</button>
+        </form>
+        ${extras.length?`<div class="routine-list">${extras.map(t=>dailyTaskRow(t,key)).join("")}</div>`:`<div class="tiny muted">کار اضافه‌ای برای این روز ثبت نشده است.</div>`}
+      </section>
+
+      <section class="day-section">
+        <div class="day-section-head">
+          <h4>📚 یادگیری این روز</h4>
+          <button class="btn soft sm" data-action="log-session-for-date" data-date="${esc(key)}">＋ ثبت یادگیری</button>
+        </div>
+        ${sessions.length?`<div class="routine-list">${sessions.map(s=>{
+          const r=state.resources.find(x=>x.id===s.resourceId);
+          return `<div class="routine-row"><div class="routine-copy"><strong>${esc(r?.title||"منبع حذف‌شده")}</strong><small>${fa(s.amount)} ${esc(s.unit||"واحد")} · ${fmtMinutes(s.minutes)}${s.note?" · "+esc(s.note):""}</small></div><button class="icon-btn" data-action="delete-session" data-id="${esc(s.id)}">✕</button></div>`;
+        }).join("")}</div>`:`<div class="tiny muted">جلسهٔ یادگیری برای این روز ثبت نشده است.</div>`}
+      </section>
+
+      ${note?`<section class="day-section"><div class="day-section-head"><h4>📓 یادداشت این روز</h4></div><div class="tiny" style="white-space:pre-wrap;overflow-wrap:anywhere">${esc(note)}</div></section>`:""}
+    `;
+  }
+  function openCalendarModal(key){
+    calendarModalDate=key;selectedDate=key;
+    $("#calendarDayModalBody").innerHTML=renderCalendarDayModal(key);
+    $("#calendarDayModal").classList.add("show");
+  }
+  function closeCalendarModal(){
+    calendarModalDate=null;
+    $("#calendarDayModal").classList.remove("show");
+  }
+
+  function renderGoals(){
+    const goals=state.goals,challenges=state.challenges;
+    return `<div class="intro"><div><h2>هدف‌ها و چالش‌ها 🎯</h2><p>هدف‌های قابل‌اندازه‌گیری تعریف کن و مسیر چالش‌هایت را ثبت کن.</p></div></div>
+      <div class="goals-layout"><section class="panel"><div class="panel-head"><div><h3>هدف‌های من</h3><p>هدف روزانه، هفتگی یا ماهانه تعریف کن.</p></div></div>
+        <form id="goalForm"><div class="form-grid"><div class="field full"><label>عنوان هدف</label><input name="title" required maxlength="90" placeholder="مثلاً روزی ۳۰ دقیقه زبان"></div>
+          <div class="field"><label>بازهٔ هدف</label><select name="period"><option>روزانه</option><option selected>هفتگی</option><option>ماهانه</option></select></div>
+          <div class="field"><label>مبنای اندازه‌گیری</label><select name="metric"><option value="minutes">دقیقهٔ یادگیری</option><option value="sessions">جلسهٔ یادگیری</option><option value="amount">واحد پیشرفت</option><option value="routines">روتین تکمیل‌شده</option></select></div>
+          <div class="field"><label>مقدار هدف</label><input name="target" inputmode="decimal" value="۱۵۰" required></div><div class="field"><label>واحد نمایشی</label><input name="unit" value="دقیقه" maxlength="20"></div></div><div class="form-actions"><button class="btn primary">＋ افزودن هدف</button></div></form>
+        <div style="margin-top:14px">${goals.length?goals.map(g=>{const v=goalValue(g),pct=Math.min(100,Math.round(v/Math.max(1,g.target)*100));return `<div class="goal-card"><div class="goal-head"><strong>🎯 ${esc(g.title)}</strong><button class="icon-btn" data-action="delete-goal" data-id="${esc(g.id)}">✕</button></div><small>${esc(g.period)} · ${fa(v)} از ${fa(g.target)} ${esc(g.unit)}</small><div class="goal-progress"><div class="goal-progress-head"><span>پیشرفت</span><strong>${fa(pct)}٪</strong></div><div class="bar"><span style="width:${pct}%"></span></div></div></div>`;}).join(""):`<div class="empty">هنوز هدفی تعریف نکرده‌ای.</div>`}</div>
+      </section><section class="panel"><div class="panel-head"><div><h3>چالش جدید 🌱</h3><p>برای یک تغییر کوچک، بازه‌ای مشخص انتخاب کن.</p></div></div>
+        <form id="challengeForm"><div class="form-grid"><div class="field full"><label>نام چالش</label><input name="title" required maxlength="90" placeholder="مثلاً ۱۰ روز مطالعهٔ پیوسته"></div>
+          <div class="field"><label>مدت (روز)</label><input name="duration" inputmode="numeric" value="۱۰" required></div><div class="field"><label>تاریخ شروع (شمسی)</label><input name="startDate" dir="ltr" value="${jShort(new Date())}" required></div>
+          <div class="field full"><label>توضیحات (اختیاری)</label><input name="notes" maxlength="140" placeholder="قوانین یا توضیح کوتاه چالش"></div></div><div class="form-actions"><button class="btn primary">ساخت چالش</button></div></form>
+        <div style="margin-top:14px">${challenges.length?challenges.map(c=>{const n=c.checkins.length,pct=Math.min(100,Math.round(n/Math.max(1,c.duration)*100)),done=c.checkins.includes(today());return `<div class="challenge-card"><div class="challenge-head"><strong>🌱 ${esc(c.title)}</strong><button class="icon-btn" data-action="delete-challenge" data-id="${esc(c.id)}">✕</button></div><small>${fa(n)} از ${fa(c.duration)} روز · شروع ${esc(jDate(fromKey(c.startDate),{year:"numeric",month:"long",day:"numeric"}))}</small><div class="bar"><span style="width:${pct}%"></span></div><div class="goal-head"><small>${fa(pct)}٪ پیشرفت</small><button class="btn soft sm" data-action="challenge-check" data-id="${esc(c.id)}" ${done?"disabled":""}>${done?"امروز ثبت شده":"ثبت انجام امروز"}</button></div>${c.notes?`<small>${esc(c.notes)}</small>`:""}</div>`;}).join(""):`<div class="empty">هنوز چالشی نساخته‌ای. چالش اولت را شروع کن!</div>`}</div>
+      </section></div>`;
+  }
+  function profileMetrics(profile){
+    const sessions=profile.sessions||[],routines=profile.routines||[],completions=profile.completions||{},studyDays=profile.studyDays||{};
+    const todayMins=sessions.filter(s=>s.date===today()).reduce((a,s)=>a+(Number(s.minutes)||0),0);
+    const allMinutes=sessions.reduce((a,s)=>a+(Number(s.minutes)||0),0);
+    const days=[...new Set([...sessions.filter(s=>s.amount>0||s.minutes>0).map(s=>s.date),...Object.keys(studyDays).filter(k=>studyDays[k])])].filter(k=>k<=today()).sort();
+    const set=new Set(days);let cursor=today();if(!set.has(cursor)){const y=keyOf(plusDays(new Date(),-1));cursor=set.has(y)?y:null;}
+    let streak=0;while(cursor&&set.has(cursor)){streak++;cursor=keyOf(plusDays(fromKey(cursor),-1));}
+    const due=routines.filter(r=>(r.days||[0,1,2,3,4,5,6]).includes(new Date().getDay()));
+    const done=(completions[today()]||[]).filter(id=>due.some(r=>r.id===id)).length;
+    return {todayMins,allMinutes,streak,studyDays:days.length,resources:(profile.resources||[]).length,routines:routines.length,done,due:due.length};
+  }
+  function renderTogether(){
+    const t=state.together,m=t.members,active=getProfile(state.activeProfileId)||state.profiles[0];
+    const profileOptions=state.profiles.map(p=>`<option value="${esc(p.id)}" ${p.id===state.activeProfileId?"selected":""}>${esc(p.name||"بدون نام")}</option>`).join("");
+    const comparison=state.profiles.map((p,i)=>{const x=profileMetrics(p),isActive=p.id===state.activeProfileId;return `<article class="member-card"><div class="member-head"><strong>${i===0?"👤":"🤝"} ${esc(p.name||"بدون نام")}</strong>${isActive?'<span class="pill">پروفایل فعال</span>':""}</div><small>هدف: ${esc(p.goal||"هنوز هدفی تعیین نشده")}</small><div class="month-grid" style="margin-top:10px"><div class="month-stat"><small>مطالعه امروز</small><strong>${fmtMinutes(x.todayMins)}</strong></div><div class="month-stat"><small>استمرار فعلی</small><strong>${fa(x.streak)} روز</strong></div><div class="month-stat"><small>کل مطالعه</small><strong>${fmtMinutes(x.allMinutes)}</strong></div><div class="month-stat"><small>منابع / روتین‌ها</small><strong>${fa(x.resources)} / ${fa(x.routines)}</strong></div><div class="month-stat"><small>روتین امروز</small><strong>${fa(x.done)} از ${fa(x.due)}</strong></div></div></article>`;}).join("");
+    return `<div class="intro"><div><h2>همراهی دونفره و پروفایل‌ها ♧</h2><p>فضای مستقل هر نفر، مقایسهٔ پیشرفت و تبادل امن اطلاعات با فایل.</p></div><span class="pill">آفلاین · چندپروفایلی</span></div>
+      <section class="panel"><div class="panel-head"><div><h3>پروفایل فعال</h3><p>منابع، جلسه‌ها، روتین‌ها، کارهای روزانه، هدف‌ها، چالش‌ها و یادداشت‌ها برای هر پروفایل جدا نگهداری می‌شوند.</p></div></div>
+        <form id="profileMetaForm"><div class="form-grid"><div class="field"><label for="activeProfileSelect">انتخاب پروفایل</label><select id="activeProfileSelect" name="activeProfileId">${profileOptions}</select></div><div class="field"><label for="profileName">نام پروفایل فعال</label><input id="profileName" name="name" maxlength="35" value="${esc(active?.name||"")}" placeholder="نام شما"></div><div class="field full"><label for="profileGoal">هدف اصلی این پروفایل</label><input id="profileGoal" name="goal" maxlength="120" value="${esc(active?.goal||"")}" placeholder="مثلاً رسیدن به سطح B2 زبان انگلیسی"></div></div><div class="form-actions"><button class="btn primary">ذخیرهٔ مشخصات پروفایل</button></div></form>
+        <div class="notice" style="margin-top:10px">با تغییر پروفایل، همهٔ بخش‌های شخصی برنامه به اطلاعات همان نفر تغییر می‌کند؛ اطلاعات پروفایل‌های دیگر دست‌نخورده می‌ماند.</div>
+      </section>
+      <section class="panel"><div class="panel-head"><div><h3>ساخت پروفایل مستقل جدید</h3><p>برای نفر دوم یا هر فضای شخصی دیگر، اطلاعات جداگانه بساز.</p></div></div>
+        <form id="newProfileForm"><div class="form-grid"><div class="field"><label>نام پروفایل جدید</label><input name="name" maxlength="35" required placeholder="مثلاً سارا"></div><div class="field"><label>هدف اصلی</label><input name="goal" maxlength="120" placeholder="مثلاً روزی ۳۰ دقیقه مطالعه"></div></div><div class="form-actions"><button class="btn outline">＋ ساخت پروفایل مستقل</button></div></form>
+      </section>
+      <section class="panel"><div class="panel-head"><div><h3>داشبورد مقایسه‌ای 📊</h3><p>پیشرفت روزانه، استمرار و فعالیت هر پروفایل را کنار هم ببین.</p></div><span class="pill">بر اساس داده‌های ثبت‌شده</span></div><div class="member-grid">${comparison}</div></section>
+      <section class="panel"><div class="panel-head"><div><h3>انتخاب اطلاعات برای اشتراک‌گذاری</h3><p>فقط بخش‌هایی را که می‌خواهی در فایل قرار بگیرند انتخاب کن؛ یادداشت‌ها به‌صورت پیش‌فرض خصوصی می‌مانند.</p></div></div>
+        <div class="form-grid"><div class="field full"><label><input type="checkbox" id="share-resources" checked> منابع یادگیری و میزان پیشرفت</label></div><div class="field full"><label><input type="checkbox" id="share-study" checked> جلسه‌های یادگیری و روزهای مطالعه</label></div><div class="field full"><label><input type="checkbox" id="share-routines" checked> روتین‌ها، کارهای روزانه و تاریخچهٔ انجام آن‌ها</label></div><div class="field full"><label><input type="checkbox" id="share-goals" checked> هدف‌های شخصی</label></div><div class="field full"><label><input type="checkbox" id="share-challenges" checked> چالش‌ها و روزهای انجام‌شده</label></div><div class="field full"><label><input type="checkbox" id="share-notes"> یادداشت‌های روزانه (خصوصی؛ انتخاب پیش‌فرض خاموش)</label></div></div>
+        <div class="backup-actions" style="margin-top:12px"><button class="btn primary sm" data-action="export-profile">↓ خروجی پروفایل و بخش‌های انتخاب‌شده</button><button class="btn outline sm" data-action="import-profile-trigger">↑ Import فایل پروفایل</button><input id="profileImportFile" class="hidden" type="file" accept="application/json,.json"></div><p class="tiny muted" id="profileSyncStatus" style="margin-top:9px">${active?.lastImportedAt?`آخرین ورود اطلاعات این پروفایل: ${esc(active.lastImportedAt)}`:"Import اطلاعات به پروفایل متناظر اضافه می‌کند و موارد تکراری را تا حد امکان تشخیص می‌دهد."}</p>
+      </section>
+      <section class="panel"><div class="panel-head"><div><h3>گزارش روزانهٔ همراهان</h3><p>برای مقایسهٔ سریع، هر نفر می‌تواند چک‌این روزانه ثبت کند.</p></div></div>
+        <form id="membersForm"><div class="member-grid"><div class="member-card"><div class="member-head"><strong>👤 نفر اول</strong><small>همراه اول</small></div><input name="oneName" maxlength="35" value="${esc(m.one.name)}" placeholder="نام نفر اول"><input name="oneGoal" maxlength="90" value="${esc(m.one.goal)}" placeholder="هدف اصلی نفر اول"></div><div class="member-card"><div class="member-head"><strong>🤝 نفر دوم</strong><small>همراه دوم</small></div><input name="twoName" maxlength="35" value="${esc(m.two.name)}" placeholder="نام نفر دوم"><input name="twoGoal" maxlength="90" value="${esc(m.two.goal)}" placeholder="هدف اصلی نفر دوم"></div></div><div class="form-actions"><button class="btn outline">ذخیرهٔ نام و هدف همراهان</button></div></form>
+        <form id="checkinForm" style="margin-top:12px"><div class="form-grid"><div class="field"><label>انتخاب نفر</label><select name="member"><option value="one">${esc(m.one.name||"نفر اول")}</option><option value="two">${esc(m.two.name||"نفر دوم")}</option></select></div><div class="field"><label>پیشرفت امروز (دقیقه)</label><input name="minutes" inputmode="numeric" value="۲۵" required></div><div class="field full"><label>یادداشت امروز</label><input name="note" maxlength="140" placeholder="امروز چه کاری انجام دادی؟"></div></div><div class="form-actions"><button class="btn soft">ثبت پیشرفت روزانه</button></div></form>
+        <div class="member-grid" style="margin-top:13px">${["one","two"].map(id=>{const member=m[id],checks=t.checkins.filter(c=>c.member===id),todayCheck=checks.find(c=>c.date===today()),sum=checks.reduce((a,c)=>a+c.minutes,0);return `<div class="member-card"><div class="member-head"><strong>${id==="one"?"👤":"🤝"} ${esc(member.name||"بدون نام")}</strong><span class="pill">${todayCheck?fa(todayCheck.minutes)+" دقیقه امروز":"هنوز ثبت نکرده"}</span></div><small>هدف: ${esc(member.goal||"هنوز هدفی تعیین نشده")}</small><p class="tiny muted">مجموع ثبت‌شده: ${fmtMinutes(sum)} · ${fa(checks.length)} روز فعال</p>${todayCheck?.note?`<small>${esc(todayCheck.note)}</small>`:""}</div>`;}).join("")}</div>
+      </section>
+      <section class="panel"><div class="panel-head"><div><h3>تبادل گزارش همراهان</h3><p>این بخش جدا از Import پروفایل شخصی است و فقط چک‌این‌های دونفره را جابه‌جا می‌کند.</p></div></div><div class="backup-actions"><button class="btn primary sm" data-action="export-together">↓ خروجی چک‌این همراهان</button><button class="btn outline sm" data-action="import-together">↑ وارد کردن چک‌این همراهان</button><input id="togetherFile" class="hidden" type="file" accept="application/json,.json"></div><p class="tiny muted" style="margin:9px 0 0">${t.lastImport?`آخرین ورود فایل همراهان: ${esc(t.lastImport)}`:"هنوز فایل همراهانی وارد نشده است."}</p></section>`;
+  }
+  function renderSettings(){
+    const s=state.settings,restricted=isLocalRestrictedOrigin(),supported="Notification"in window;
+    const permission=restricted
+      ?"این فایل به‌صورت محلی (از تلگرام یا حافظهٔ گوشی) باز شده است. مرورگر کروم روی آدرس‌های content:// و file:// اجازهٔ ارسال نوتیفیکیشن سیستمی گوشی را مسدود می‌کند؛ اما یادآوری درون‌برنامه‌ای (بنر، صدا و ویبره) فعال شده است."
+      :!supported?"این مرورگر از اعلان‌های وب پشتیبانی نمی‌کند."
+      :Notification.permission==="granted"?"اجازهٔ اعلان‌های سیستمی مرورگر فعال است."
+      :Notification.permission==="denied"?"اجازهٔ اعلان‌ها در تنظیمات مرورگر مسدود شده است."
+      :"برای دریافت اعلان سیستمی مرورگر، ابتدا اجازه را فعال کن.";
+    return `<div class="intro"><div><h2>تنظیمات شخصی ⚙</h2><p>هدف‌ها، یادآورهای روتین و استریک، صدا، پوسته و نسخهٔ پشتیبان را مدیریت کن.</p></div></div>
+      <div class="settings-layout"><section class="panel"><form id="settingsForm">
+        <h3 style="font-size:11px;margin:0 0 3px">هدف‌های یادگیری</h3><p class="tiny muted">هدف‌هایی واقع‌بینانه انتخاب کن که با برنامهٔ روزانه‌ات هماهنگ باشند.</p>
+        <div class="setting-row"><div><strong>هدف روزانهٔ مطالعه</strong><small>بر حسب دقیقه</small></div><div class="setting-control"><input name="dailyTargetMinutes" inputmode="numeric" value="${esc(s.dailyTargetMinutes)}"></div></div>
+        <div class="setting-row"><div><strong>هدف هفتگی</strong><small>مجموع دقیقه در هفته</small></div><div class="setting-control"><input name="weeklyGoalMinutes" inputmode="numeric" value="${esc(s.weeklyGoalMinutes)}"></div></div>
+
+        <h3 style="font-size:11px;margin:16px 0 3px">یادآوری‌های استریک و چالش (پیگیر و دلگرم‌کننده) 🔥</h3>
+        <p class="tiny muted">تا وقتی یادگیری یا چالش فعال امروز انجام نشده، هر چند ساعت یک‌بار با پیام دلگرم‌کننده یادآوری می‌شود.</p>
+        <div class="setting-row"><div><strong>یادآوری دوره‌ای استریک و چالش</strong><small>ارسال پیام دلگرم‌کننده تا زمان ثبت امروز</small></div><label class="switch"><input name="streakNudgeEnabled" type="checkbox" ${s.streakNudgeEnabled!==false?"checked":""}><span></span></label></div>
+        <div class="setting-row"><div><strong>فاصلهٔ تکرار اعلان (ساعت)</strong><small>پیش‌فرض: هر ۲ ساعت یک‌بار</small></div><div class="setting-control"><input name="streakNudgeIntervalHours" inputmode="numeric" value="${esc(s.streakNudgeIntervalHours||2)}"></div></div>
+        <div class="setting-row"><div><strong>شروع بازهٔ یادآوری</strong><small>قبل از این ساعت مزاحمت ایجاد نمی‌شود</small></div><div class="setting-control"><input name="streakNudgeStartTime" type="time" value="${esc(s.streakNudgeStartTime||"10:00")}"></div></div>
+        <div class="setting-row"><div><strong>پایان بازهٔ یادآوری</strong><small>بعد از این ساعت اعلانی ارسال نمی‌شود</small></div><div class="setting-control"><input name="streakNudgeEndTime" type="time" value="${esc(s.streakNudgeEndTime||"22:00")}"></div></div>
+
+        <h3 style="font-size:11px;margin:16px 0 3px">یادآوری‌های روتین و عمومی 🔔</h3>
+        <div class="setting-row"><div><strong>یادآوری درون‌برنامه‌ای (بنر + پیام)</strong><small>برای روتین‌ها و استریک روی موبایل همیشه کار می‌کند</small></div><label class="switch"><input name="inAppRemindersEnabled" type="checkbox" ${s.inAppRemindersEnabled!==false?"checked":""}><span></span></label></div>
+        <div class="setting-row"><div><strong>صدا و ویبرهٔ یادآوری</strong><small>پخش زنگ ملایم و ویبره هنگام رسیدن زمان روتین</small></div><label class="switch"><input name="reminderSoundEnabled" type="checkbox" ${s.reminderSoundEnabled!==false?"checked":""}><span></span></label></div>
+        <div class="setting-row"><div><strong>یادآوری روزانهٔ یادگیری</strong><small>اگر امروز جلسه‌ای ثبت نشده باشد</small></div><div class="setting-control"><input name="studyReminderTime" type="time" value="${esc(s.studyReminderTime)}"></div></div>
+        <div class="setting-row"><div><strong>یادآوری عادت‌های انجام‌نشده</strong><small>مرور روزانهٔ روتین‌های باقی‌مانده</small></div><div class="setting-control"><input name="incompleteReminderTime" type="time" value="${esc(s.incompleteReminderTime)}"></div></div>
+        <div class="setting-row"><div><strong>اعلان سیستمی مرورگر (فقط روی HTTPS)</strong><small>در صورت بازکردن از لینک وب (مثل GitHub Pages / Netlify)</small></div><label class="switch"><input name="notificationsEnabled" type="checkbox" ${s.notificationsEnabled?"checked":""}><span></span></label></div>
+        <div class="notice ${restricted?"warn":""}" style="margin:10px 0">${esc(permission)}</div>
+        <div class="backup-actions"><button class="btn outline sm" type="button" data-action="request-notifications">فعال‌سازی اعلان مرورگر</button><button class="btn soft sm" type="button" data-action="test-streak-nudge">🔔 آزمایش یادآوری (با صدا و ویبره)</button></div>
+        <div class="form-actions"><button class="btn primary">ذخیرهٔ تنظیمات</button></div>
+      </form></section>
+      <div class="stack">
+        <section class="panel"><div class="panel-head"><div><h3>پشتیبان‌گیری و اطلاعات</h3><p>اطلاعات ROOZ روی همین مرورگر نگهداری می‌شود.</p></div></div>
+          <div class="backup-actions"><button class="btn primary sm" data-action="export-data">↓ دریافت نسخهٔ پشتیبان</button><button class="btn outline sm" data-action="import-trigger">↑ بازیابی فایل پشتیبان</button><input id="importFile" class="hidden" type="file" accept="application/json,.json"></div>
+          <div class="notice" style="margin-top:12px"><strong>نکتهٔ مهم برای موبایل</strong><br>اگر فایل را مستقیماً از تلگرام باز می‌کنی، برای انتقال اطلاعات به نسخهٔ جدید حتماً اول از نسخهٔ قبلی «دریافت نسخهٔ پشتیبان» بزن و اینجا بازیابی کن.</div>
+        </section>
+        <section class="panel"><div class="panel-head"><div><h3>چرا روی گوشی نوتیفیکیشن سیستمی نمی‌آید؟</h3><p>محدودیت امنیتی کروم اندروید</p></div></div>
+          <p class="tiny muted">کروم اندروید به فایل‌های محلی (<code>file://</code> یا <code>content://org.telegram...</code>) اجازهٔ ارسال نوتیفیکیشن به نوار اعلان گوشی را نمی‌دهد. در این نسخه یادآوری‌های <strong>درون‌برنامه‌ای با بنر، صدا و ویبره</strong> اضافه شده‌اند تا وقتی تب باز است کار کنند. برای دریافت نوتیفیکیشن در نوار اعلان گوشی، باید این فایل HTML را روی یک هاست رایگان HTTPS (مثل Netlify Drop یا GitHub Pages) قرار دهی.</p>
+        </section>
+        <section class="panel"><div class="panel-head"><div><h3>پوستهٔ برنامه</h3><p>حالت نمایش از نوار بالایی هم قابل تغییر است.</p></div></div><button class="btn soft sm" data-action="toggle-theme">تغییر حالت روشن / تاریک</button><button class="btn danger sm" data-action="clear-data" style="margin-right:5px">پاک‌کردن همهٔ اطلاعات</button></section>
+      </div></div>`;
+  }
+
+  function updateTheme(){
+    const dark=state.settings.theme==="dark";document.body.classList.toggle("dark",dark);
+    $("#themeToggle").textContent=dark?"☀":"☾";
+    $("#themeToggle").title=dark?"فعال‌سازی حالت روشن":"فعال‌سازی دارک مود";
+    $("#themeToggle").setAttribute("aria-label",dark?"فعال‌سازی حالت روشن":"فعال‌سازی دارک مود");
+    const meta=$('meta[name="theme-color"]');if(meta)meta.content=dark?"#111b1b":"#f5f7f6";
+  }
+  function toggleTheme(){
+    state.settings.theme=state.settings.theme==="dark"?"light":"dark";save();updateTheme();
+    toast(state.settings.theme==="dark"?"دارک مود فعال شد.":"حالت روشن فعال شد.");
+  }
+  function pendingItems(){
+    const stats=routineStats(),pending=stats.list.filter(r=>!isDone(r.id)).sort((a,b)=>(a.time||"23:59").localeCompare(b.time||"23:59"));
+    const pendingChallenges=activePendingChallenges();
+    return {pending,learningPending:sessionsOn(today()).length===0,pendingChallenges};
+  }
+  function updateNotifications(){
+    const {pending,learningPending,pendingChallenges}=pendingItems(),count=pending.length+(learningPending?1:0)+pendingChallenges.length;
+    $("#notificationCount").hidden=count===0;$("#notificationCount").textContent=fa(count);
+    $("#notificationSummary").textContent=count?`${fa(count)} یادآوری یا کار باقی‌مانده`:"امروز همه‌چیز مرتب است.";
+    const rows=[];
+    if(learningPending)rows.push(`<div class="task-item"><span class="task-dot" style="background:var(--primary)"></span><div class="task-copy"><strong>استریک یادگیری روزانه 🔥</strong><small>هنوز جلسه‌ای برای امروز ثبت نشده است.${state.settings.streakNudgeEnabled?` (یادآوری هر ${fa(state.settings.streakNudgeIntervalHours||2)} ساعت)`:""}</small></div></div>`);
+    pendingChallenges.forEach(c=>rows.push(`<div class="task-item"><span class="task-dot" style="background:#887bd0"></span><div class="task-copy"><strong>چالش: ${esc(c.title)} 🌱</strong><small>امروز هنوز تیک نخورده است.</small></div></div>`));
+    pending.forEach(r=>rows.push(`<div class="task-item"><span class="task-dot"></span><div class="task-copy"><strong>${esc(r.title)}</strong><small>${esc(CATS[r.category]||"روتین")} · ${esc(timeFa(r.time))}</small></div></div>`));
+    $("#notificationList").innerHTML=rows.length?rows.join(""):`<div class="empty">یادآوری انجام‌نشده‌ای نداری. آفرین! 🌱</div>`;
+  }
+  function renderApp(){
+    const [title,subtitle]=META[view];$("#topTitle").textContent=title;const activeProfile=getProfile(state.activeProfileId);$("#topSubtitle").textContent=activeProfile?.name?`${subtitle} · ${activeProfile.name}`:subtitle;
+    $("#topDate").textContent=jDate(new Date(),{weekday:"short",year:"numeric",month:"short",day:"numeric"});
+    $$(".nav-item,.mobile-nav button").forEach(b=>b.classList.toggle("active",b.dataset.view===view));
+    const renderers={dashboard:renderDashboard,learning:renderLearning,routines:renderRoutines,calendar:renderCalendar,insights:renderInsights,goals:renderGoals,together:renderTogether,settings:renderSettings};
+    $("#viewRoot").innerHTML=renderers[view]();updateTheme();updateNotifications();
+    if(calendarModalDate&&$("#calendarDayModal").classList.contains("show")){
+      $("#calendarDayModalBody").innerHTML=renderCalendarDayModal(calendarModalDate);
+    }
+  }
+  function setView(next){
+    if(!META[next])return;view=next;$("#notificationPopover").hidden=true;closeCalendarModal();renderApp();window.scrollTo({top:0,behavior:"smooth"});
+  }
+  function showResourceForm(id=null){
+    const form=$("#resourceForm");if(!form)return;form.hidden=false;form.dataset.editId=id||"";form.reset();
+    $("#resourceFormTitle").textContent=id?"ویرایش منبع یادگیری":"افزودن منبع یادگیری";
+    if(id){const r=state.resources.find(x=>x.id===id);if(!r)return;
+      form.elements.title.value=r.title;form.elements.type.value=r.type;form.elements.total.value=r.total;form.elements.unit.value=r.unit;
+      form.elements.progress.value=r.progress;form.elements.dailyTarget.value=r.dailyTarget||"";
+      form.elements.startDate.value=jShort(fromKey(r.startDate));form.elements.notes.value=r.notes||"";
+    }else{form.elements.startDate.value=jShort(new Date());form.elements.progress.value="۰";}
+    form.scrollIntoView({behavior:"smooth",block:"center"});
+  }
+  function showRoutineForm(id=null){
+    const form=$("#routineForm");if(!form)return;form.hidden=false;form.dataset.editId=id||"";form.reset();
+    $("#routineFormTitle").textContent=id?"ویرایش روتین":"ساخت روتین جدید";
+    if(id){const r=state.routines.find(x=>x.id===id);if(!r)return;
+      form.elements.title.value=r.title;form.elements.category.value=r.category;form.elements.time.value=r.time||"08:00";form.elements.description.value=r.description||"";
+      $$('input[name="days"]',form).forEach(input=>input.checked=r.days.includes(Number(input.value)));
+    }else{$$('input[name="days"]',form).forEach(input=>input.checked=true);}
+    form.scrollIntoView({behavior:"smooth",block:"center"});
+  }
+  function openStudyModal(id=null,dateKey=null){
+    if(!state.resources.length){toast("اول یک منبع یادگیری اضافه کن.");setView("learning");showResourceForm();return;}
+    $("#sessionResource").innerHTML=state.resources.map(r=>`<option value="${esc(r.id)}">${esc(r.title)}</option>`).join("");
+    if(id)$("#sessionResource").value=id;
+    $("#sessionDate").value=jShort(dateKey?fromKey(dateKey):new Date());$("#sessionMinutes").value="۲۵";$("#sessionNote").value="";
+    updateSessionUnitLabel();$("#studyModal").classList.add("show");
+  }
+  function updateSessionUnitLabel(){
+    const r=state.resources.find(x=>x.id===$("#sessionResource").value);
+    $("#sessionAmountLabel").textContent=r?`مقدار پیشرفت (${r.unit})`:"مقدار پیشرفت";
+    $("#sessionAmount").value=r?fa(r.dailyTarget||1):"۱";
+  }
+  function number(value,fallback=0){const n=Number(enDigits(value).replace(/,/g,"").trim());return Number.isFinite(n)?n:fallback;}
+  function saveResource(form){
+    const d=new FormData(form),title=String(d.get("title")||"").trim(),total=number(d.get("total"),NaN),progress=number(d.get("progress"),0);
+    const startText=String(d.get("startDate")||"").trim(),start=startText?parseJalali(startText):new Date();
+    if(!title||!Number.isFinite(total)||total<=0){toast("عنوان و مقدار کل معتبر را وارد کن.");return;}
+    if(!start){toast("تاریخ شروع را شمسی وارد کن؛ نمونه: ۱۴۰۵/۰۹/۲۱");return;}
+    const values={title,type:String(d.get("type")),total,unit:String(d.get("unit")),progress:Math.max(0,Math.min(total,progress)),dailyTarget:Math.max(0,number(d.get("dailyTarget"),0)),startDate:keyOf(start),notes:String(d.get("notes")||"").trim()};
+    const id=form.dataset.editId;
+    if(id){const index=state.resources.findIndex(r=>r.id===id);if(index>=0)state.resources[index]={...state.resources[index],...values};toast("منبع یادگیری ویرایش شد.");}
+    else{state.resources.unshift({id:uid(),...values,createdAt:new Date().toISOString()});toast("منبع جدید اضافه شد.");}
+    save();renderApp();
+  }
+  function saveSession(form,modal=false){
+    const d=new FormData(form),r=state.resources.find(x=>x.id===d.get("resourceId")),amount=number(d.get("amount"),0),minutes=number(d.get("minutes"),0),date=parseJalali(d.get("date"));
+    if(!r||amount<=0||minutes<0||!date){toast("منبع، مقدار یادگیری و تاریخ شمسی معتبر را وارد کن.");return;}
+    const sessionDate=keyOf(date);
+    state.sessions.push({id:uid(),resourceId:r.id,date:sessionDate,amount,unit:r.unit,minutes,note:String(d.get("note")||"").trim(),createdAt:new Date().toISOString()});
+    state.studyDays[sessionDate]=true;
+    if(sessionDate===today())state.notificationsSent[`${sessionDate}:study`]=true;
+    r.progress=Math.min(r.total,r.progress+amount);save();renderApp();
+    if(modal)$("#studyModal").classList.remove("show");toast("جلسهٔ یادگیری ثبت شد؛ آفرین! استریکت حفظ شد 🔥");
+  }
+  function saveRoutine(form){
+    const d=new FormData(form),title=String(d.get("title")||"").trim(),days=d.getAll("days").map(Number);
+    if(!title||!days.length){toast("عنوان و دست‌کم یک روز تکرار را انتخاب کن.");return;}
+    const values={title,category:String(d.get("category")||"custom"),time:String(d.get("time")||""),days,description:String(d.get("description")||"").trim()},id=form.dataset.editId;
+    if(id){const index=state.routines.findIndex(r=>r.id===id);if(index>=0)state.routines[index]={...state.routines[index],...values};toast("روتین ویرایش شد.");}
+    else{state.routines.push({id:uid(),...values,createdAt:new Date().toISOString()});toast("روتین جدید ساخته شد.");}
+    save();renderApp();
+  }
+  function saveDailyTask(form){
+    const d=new FormData(form),title=String(d.get("title")||"").trim(),time=String(d.get("time")||"").trim(),dateKey=form.dataset.date||today();
+    if(!title){toast("عنوان کار را وارد کن.");return;}
+    if(!state.dailyTasks)state.dailyTasks={};
+    if(!Array.isArray(state.dailyTasks[dateKey]))state.dailyTasks[dateKey]=[];
+    state.dailyTasks[dateKey].push({id:uid(),title,time,note:"",done:false,createdAt:new Date().toISOString()});
+    save();renderApp();toast("کار اضافه‌برنامه ثبت شد (بدون فشار روی آمارت 🌿).");
+  }
+  function toggleDailyTask(id,dateKey,checked){
+    const list=dailyTasksOn(dateKey),item=list.find(t=>t.id===id);
+    if(!item)return;
+    item.done=!!checked;save();renderApp();
+    toast(checked?"عالی! کار اضافه‌برنامه انجام شد (+۵ XP) ✨":"وضعیت کار به‌روزرسانی شد.");
+  }
+  function deleteDailyTask(id,dateKey){
+    if(!state.dailyTasks?.[dateKey])return;
+    state.dailyTasks[dateKey]=state.dailyTasks[dateKey].filter(t=>t.id!==id);
+    save();renderApp();toast("کار اضافه‌برنامه حذف شد؛ خیالت راحت 🌱");
+  }
+  function moveDailyTask(id,fromDate,toDate,label){
+    const list=dailyTasksOn(fromDate),idx=list.findIndex(t=>t.id===id);
+    if(idx<0)return;
+    const [task]=list.splice(idx,1);
+    task.done=false;
+    if(!state.dailyTasks[toDate])state.dailyTasks[toDate]=[];
+    state.dailyTasks[toDate].push(task);
+    save();renderApp();toast(`کار به ${label} منتقل شد.`);
+  }
+  function toggleRoutine(id,checked,dateKey=today()){
+    const key=dateKey||today(),ids=completedIds(key).filter(x=>x!==id);
+    if(checked){ids.push(id);state.notificationsSent[`${key}:routine:${id}`]=true;}
+    state.completions[key]=ids;save();renderApp();
+    toast(checked?"روتین انجام‌شده ثبت شد.":"وضعیت روتین به‌روزرسانی شد.");
+  }
+  function toggleChallengeDate(id,dateKey,checked){
+    const c=state.challenges.find(x=>x.id===id);if(!c)return;
+    c.checkins=c.checkins.filter(k=>k!==dateKey);
+    if(checked)c.checkins.push(dateKey);
+    c.checkins.sort();save();renderApp();
+    toast(checked?"روز چالش ثبت شد؛ آفرین! 🔥":"تیک این روز چالش برداشته شد.");
+  }
+  function deleteResource(id){
+    const r=state.resources.find(x=>x.id===id);if(!r||!confirm(`منبع «${r.title}» و جلسه‌های ثبت‌شدهٔ آن حذف شود؟`))return;
+    state.resources=state.resources.filter(x=>x.id!==id);state.sessions=state.sessions.filter(x=>x.resourceId!==id);save();renderApp();toast("منبع و جلسه‌های مرتبط حذف شدند.");
+  }
+  function deleteRoutine(id){
+    const r=state.routines.find(x=>x.id===id);if(!r||!confirm(`روتین «${r.title}» حذف شود؟ سابقهٔ انجام آن نیز پاک می‌شود.`))return;
+    state.routines=state.routines.filter(x=>x.id!==id);Object.keys(state.completions).forEach(k=>state.completions[k]=state.completions[k].filter(x=>x!==id));
+    save();renderApp();toast("روتین حذف شد.");
+  }
+  function deleteSession(id){
+    const s=state.sessions.find(x=>x.id===id);if(!s||!confirm("این جلسهٔ یادگیری حذف شود؟"))return;
+    const r=state.resources.find(x=>x.id===s.resourceId);if(r)r.progress=Math.max(0,r.progress-s.amount);
+    state.sessions=state.sessions.filter(x=>x.id!==id);save();renderApp();toast("جلسه حذف شد.");
+  }
+  function saveSettings(form){
+    const d=new FormData(form),daily=number(d.get("dailyTargetMinutes"),45),weeklyGoal=number(d.get("weeklyGoalMinutes"),300),nudgeInterval=number(d.get("streakNudgeIntervalHours"),2);
+    if(daily<=0||weeklyGoal<=0){toast("هدف‌های روزانه و هفتگی باید بیشتر از صفر باشند.");return;}
+    state.settings.dailyTargetMinutes=daily;state.settings.weeklyGoalMinutes=weeklyGoal;
+    state.settings.studyReminderTime=String(d.get("studyReminderTime")||"20:00");
+    state.settings.incompleteReminderTime=String(d.get("incompleteReminderTime")||"21:00");
+    state.settings.notificationsEnabled=d.get("notificationsEnabled")==="on";
+    state.settings.inAppRemindersEnabled=d.get("inAppRemindersEnabled")==="on";
+    state.settings.reminderSoundEnabled=d.get("reminderSoundEnabled")==="on";
+    state.settings.streakNudgeEnabled=d.get("streakNudgeEnabled")==="on";
+    state.settings.streakNudgeIntervalHours=Math.max(1,Math.min(12,Math.round(nudgeInterval)||2));
+    state.settings.streakNudgeStartTime=String(d.get("streakNudgeStartTime")||"10:00");
+    state.settings.streakNudgeEndTime=String(d.get("streakNudgeEndTime")||"22:00");
+    save();renderApp();toast("تنظیمات ذخیره شد.");
+    if(state.settings.notificationsEnabled&&!isLocalRestrictedOrigin()&&("Notification"in window)&&Notification.permission!=="granted")requestNotifications();
+  }
+  function saveGoal(form){
+    const d=new FormData(form),title=String(d.get("title")||"").trim(),target=number(d.get("target"),0);
+    if(!title||target<=0){toast("عنوان و مقدار هدف معتبر را وارد کن.");return;}
+    state.goals.push({id:uid(),title,period:String(d.get("period")),metric:String(d.get("metric")),target,unit:String(d.get("unit")||"واحد")});
+    save();renderApp();toast("هدف جدید ثبت شد.");
+  }
+  function saveChallenge(form){
+    const d=new FormData(form),title=String(d.get("title")||"").trim(),duration=number(d.get("duration"),0),start=parseJalali(d.get("startDate"));
+    if(!title||duration<=0||!start){toast("عنوان، مدت و تاریخ شروع شمسی معتبر را وارد کن.");return;}
+    state.challenges.push({id:uid(),title,duration,startDate:keyOf(start),notes:String(d.get("notes")||"").trim(),checkins:[]});
+    save();renderApp();toast("چالش جدید ساخته شد.");
+  }
+  function saveProfileMeta(form){
+    const d=new FormData(form),p=getProfile(state.activeProfileId);if(!p)return;
+    p.name=String(d.get("name")||"").trim()||"بدون نام";p.goal=String(d.get("goal")||"").trim();
+    save();renderApp();toast("مشخصات پروفایل ذخیره شد.");
+  }
+  function createProfile(form){
+    const d=new FormData(form),name=String(d.get("name")||"").trim();
+    if(!name){toast("برای پروفایل جدید یک نام وارد کن.");return;}
+    snapshotActiveProfile();
+    const p={...emptyPersonal(),id:`profile-${uid()}`,name,goal:String(d.get("goal")||"").trim(),createdAt:new Date().toISOString(),lastImportedAt:""};
+    state.profiles.push(p);state.activeProfileId=p.id;loadProfile(p.id);save();renderApp();toast("پروفایل مستقل جدید ساخته شد.");
+  }
+  function switchProfile(id){
+    if(!id||id===state.activeProfileId||!getProfile(id))return;
+    snapshotActiveProfile();state.activeProfileId=id;loadProfile(id);save();renderApp();checkReminders();toast("پروفایل فعال تغییر کرد؛ اطلاعات فضای جدید بارگذاری شد.");
+  }
+  function saveMembers(form){
+    const d=new FormData(form);
+    state.together.members.one={name:String(d.get("oneName")||"").trim()||"نفر اول",goal:String(d.get("oneGoal")||"").trim()};
+    state.together.members.two={name:String(d.get("twoName")||"").trim()||"نفر دوم",goal:String(d.get("twoGoal")||"").trim()};
+    save();renderApp();toast("پروفایل همراهان ذخیره شد.");
+  }
+  function saveCheckin(form){
+    const d=new FormData(form),member=String(d.get("member")),minutes=number(d.get("minutes"),0);
+    if(minutes<0){toast("مقدار زمان معتبر نیست.");return;}
+    const existing=state.together.checkins.find(c=>c.member===member&&c.date===today());
+    if(existing){existing.minutes=minutes;existing.note=String(d.get("note")||"").trim();}
+    else state.together.checkins.push({id:uid(),member,date:today(),minutes,note:String(d.get("note")||"").trim()});
+    save();renderApp();toast("پیشرفت امروز ثبت شد.");
+  }
+  function saveJournal(form){state.journal[today()]=String(new FormData(form).get("journal")||"");save();toast("یادداشت امروز ذخیره شد.");}
+  function downloadJSON(data,name){
+    const blob=new Blob([JSON.stringify(data,null,2)],{type:"application/json"}),url=URL.createObjectURL(blob),a=document.createElement("a");
+    a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+  }
+  function exportBackup(){
+    snapshotActiveProfile();
+    downloadJSON({app:"ROOZ",version:3,format:4,exportedAt:new Date().toISOString(),activeProfileId:state.activeProfileId,profiles:clone(state.profiles),together:clone(state.together),settings:{theme:state.settings.theme}},`rooz-backup-${jShort(new Date()).replace(/\//g,"-")}.json`);
+    toast("نسخهٔ پشتیبان کامل همهٔ پروفایل‌ها آماده شد.");
+  }
+  function mergeUnique(existing,incoming,signature,onMatch){
+    const out=Array.isArray(existing)?existing:[],idMap={};
+    (Array.isArray(incoming)?incoming:[]).forEach(raw=>{
+      const item=clone(raw),found=(item.id&&out.find(x=>x.id===item.id))||out.find(x=>signature(x)===signature(item));
+      if(found){if(item.id)idMap[item.id]=found.id||item.id;if(onMatch)onMatch(found,item);}
+      else{out.push(item);if(item.id)idMap[item.id]=item.id;}
+    });
+    return {items:out,idMap};
+  }
+  const normText=value=>String(value??"").trim().toLocaleLowerCase("fa").replace(/\s+/g," ");
+  function mergeProfileData(target,incoming){
+    const data=incoming?.data&&typeof incoming.data==="object"?incoming.data:(incoming||{}),resourceMap={},routineMap={};
+    if(Array.isArray(data.resources)){
+      const merged=mergeUnique(target.resources,data.resources,x=>`${normText(x.title)}|${normText(x.type)}`,(found,item)=>{found.progress=Math.max(Number(found.progress)||0,Number(item.progress)||0);found.total=Math.max(Number(found.total)||1,Number(item.total)||1);if(!found.notes&&item.notes)found.notes=item.notes;});
+      target.resources=merged.items;Object.assign(resourceMap,merged.idMap);
+      data.resources.forEach(r=>{const match=target.resources.find(x=>x.id===r.id)||target.resources.find(x=>normText(x.title)===normText(r.title)&&x.type===r.type);if(match&&r.id)resourceMap[r.id]=match.id;});
+    }
+    if(Array.isArray(data.routines)){
+      const merged=mergeUnique(target.routines,data.routines,x=>`${normText(x.title)}|${normText(x.category)}|${x.time||""}`,(found,item)=>{found.days=Array.from(new Set([...(found.days||[]),...(item.days||[])]));if(!found.description&&item.description)found.description=item.description;});
+      target.routines=merged.items;Object.assign(routineMap,merged.idMap);
+      data.routines.forEach(r=>{const match=target.routines.find(x=>x.id===r.id)||target.routines.find(x=>normText(x.title)===normText(r.title)&&x.category===r.category&&(x.time||"")===(r.time||""));if(match&&r.id)routineMap[r.id]=match.id;});
+    }
+    if(Array.isArray(data.sessions)){
+      const incomingSessions=data.sessions.map(x=>{
+        let resourceId=resourceMap[x.resourceId]||x.resourceId||"";
+        let resource=target.resources.find(r=>r.id===resourceId);
+        if(!resource&&x.resourceTitle){
+          resource=target.resources.find(r=>normText(r.title)===normText(x.resourceTitle));
+          if(!resource){resource={id:uid(),title:String(x.resourceTitle),type:"custom",total:1,unit:String(x.resourceUnit||x.unit||"واحد"),progress:0,dailyTarget:0,startDate:normalizeDate(x.date),notes:"منبع خلاصه‌شده از فایل اشتراک‌گذاری",createdAt:new Date().toISOString()};target.resources.push(resource);}
+          resourceId=resource.id;
+        }
+        return {...x,resourceId};
+      });
+      target.sessions=mergeUnique(target.sessions,incomingSessions,x=>`${x.date}|${x.resourceId||""}|${Number(x.amount)||0}|${Number(x.minutes)||0}|${normText(x.note)}`).items;
+    }
+    if(data.studyDays&&typeof data.studyDays==="object"){
+      target.studyDays=target.studyDays||{};Object.entries(data.studyDays).forEach(([k,v])=>{if(v)target.studyDays[normalizeDate(k)]=true;});
+    }
+    if(data.completions&&typeof data.completions==="object"){
+      target.completions=target.completions||{};Object.entries(data.completions).forEach(([date,ids])=>{const mapped=(ids||[]).map(id=>routineMap[id]||id);const key=normalizeDate(date);target.completions[key]=Array.from(new Set([...(target.completions[key]||[]),...mapped]));});
+    }
+    if(data.dailyTasks&&typeof data.dailyTasks==="object"){
+      target.dailyTasks=target.dailyTasks||{};
+      Object.entries(data.dailyTasks).forEach(([date,list])=>{
+        const key=normalizeDate(date);
+        const merged=mergeUnique(target.dailyTasks[key]||[],(list||[]).map(normalizeDailyTask),x=>`${normText(x.title)}|${x.time||""}`,(found,item)=>{found.done=found.done||item.done;});
+        target.dailyTasks[key]=merged.items;
+      });
+    }
+    if(Array.isArray(data.goals))target.goals=mergeUnique(target.goals,data.goals,x=>`${normText(x.title)}|${x.period||""}|${x.metric||""}|${Number(x.target)||0}|${normText(x.unit)}`).items;
+    if(Array.isArray(data.challenges))target.challenges=mergeUnique(target.challenges,data.challenges,x=>`${normText(x.title)}|${normalizeDate(x.startDate||x.start||today())}|${Number(x.duration)||0}`,(found,item)=>{found.checkins=Array.from(new Set([...(found.checkins||[]),...(item.checkins||[]).map(normalizeDate)]));}).items;
+    const incomingJournal=data.journal||data.notes;
+    if(incomingJournal&&typeof incomingJournal==="object"){
+      target.journal=target.journal||{};Object.entries(incomingJournal).forEach(([date,note])=>{const key=normalizeDate(date);if(!Object.prototype.hasOwnProperty.call(target.journal,key)||!target.journal[key])target.journal[key]=note;});
+    }
+    if(data.notificationsSent||data.notificationSent)target.notificationsSent={...(target.notificationsSent||{}),...(data.notificationsSent||data.notificationSent)};
+    return target;
+  }
+  function exportProfile(){
+    snapshotActiveProfile();const p=getProfile(state.activeProfileId);if(!p)return;
+    const data={};
+    const shareResources=$("#share-resources")?.checked!==false,shareStudy=$("#share-study")?.checked!==false,shareRoutines=$("#share-routines")?.checked!==false,shareGoals=$("#share-goals")?.checked!==false,shareChallenges=$("#share-challenges")?.checked!==false,shareNotes=!!$("#share-notes")?.checked;
+    if(shareResources)data.resources=clone(p.resources||[]);
+    if(shareStudy){data.sessions=clone(p.sessions||[]);data.studyDays=clone(p.studyDays||{});if(!shareResources)data.sessions=data.sessions.map(session=>{const resource=(p.resources||[]).find(r=>r.id===session.resourceId);return {...session,resourceTitle:resource?.title||session.resourceTitle||"منبع یادگیری",resourceUnit:resource?.unit||session.unit||""};});}
+    if(shareRoutines){data.routines=clone(p.routines||[]);data.completions=clone(p.completions||{});data.dailyTasks=clone(p.dailyTasks||{});}
+    if(shareGoals)data.goals=clone(p.goals||[]);
+    if(shareChallenges)data.challenges=clone(p.challenges||[]);
+    if(shareNotes)data.journal=clone(p.journal||{});
+    const payload={app:"ROOZ",format:4,exportedAt:new Date().toISOString(),profile:{id:p.id,name:p.name,goal:p.goal,settings:clone(p.settings||PROFILE_SETTINGS_DEFAULT),data}};
+    downloadJSON(payload,`rooz-${(p.name||"profile").replace(/[^a-zA-Z0-9آ-ی_-]/g,"_")}-${today()}.json`);
+    toast("فایل پروفایل با بخش‌های انتخاب‌شده آماده شد.");
+  }
+  function importProfile(file){
+    if(!file)return;const reader=new FileReader();reader.onload=()=>{
+      try{
+        const payload=JSON.parse(String(reader.result||""));
+        if(payload.app!=="ROOZ")throw new Error("invalid");
+        if(!payload.profile?.id||!payload.profile?.data||Number(payload.format)<3){
+          if(payload.data&&typeof payload.data==="object"){
+            const target=getProfile(state.activeProfileId);if(!target)throw new Error("missing target");
+            const legacy=normalizePersonal(payload.data);
+            mergeProfileData(target,{data:legacy});
+            target.settings={...(target.settings||PROFILE_SETTINGS_DEFAULT),...(legacy.settings||{})};
+            target.lastImportedAt=jDate(new Date(),{year:"numeric",month:"long",day:"numeric"})+"، "+new Date().toLocaleTimeString("fa-IR",{hour:"2-digit",minute:"2-digit"});
+            if(target.id===state.activeProfileId)loadProfile(target.id);
+            save();renderApp();toast("اطلاعات نسخهٔ قبلی به پروفایل فعال اضافه شد؛ داده‌های موجود حفظ شدند.");return;
+          }
+          throw new Error("invalid");
+        }
+        let target=getProfile(payload.profile.id);
+        if(!target){target={...emptyPersonal(),id:String(payload.profile.id),name:String(payload.profile.name||"پروفایل واردشده"),goal:String(payload.profile.goal||""),createdAt:payload.exportedAt||new Date().toISOString(),lastImportedAt:""};state.profiles.push(target);}
+        else{target.name=String(payload.profile.name||target.name);if(payload.profile.goal)target.goal=String(payload.profile.goal);}
+        mergeProfileData(target,payload.profile);
+        if(payload.profile.settings)target.settings={...(target.settings||PROFILE_SETTINGS_DEFAULT),...payload.profile.settings};
+        if(payload.profile.dailyGoal&&!payload.profile.settings)target.settings={...(target.settings||PROFILE_SETTINGS_DEFAULT),dailyTargetMinutes:Number(payload.profile.dailyGoal)||45};
+        target.lastImportedAt=jDate(new Date(),{year:"numeric",month:"long",day:"numeric"})+"، "+new Date().toLocaleTimeString("fa-IR",{hour:"2-digit",minute:"2-digit"});
+        if(target.id===state.activeProfileId)loadProfile(target.id);
+        save();renderApp();toast("اطلاعات به پروفایل اضافه شد؛ موارد تکراری دوباره ثبت نشدند.");
+      }catch(e){console.error("Profile import failed",e);toast("فایل پروفایل معتبر ROOZ انتخاب نشده است.");}
+    };reader.readAsText(file);
+  }
+  function mergeFullBackup(incoming){
+    incoming.profiles.forEach(source=>{
+      let target=getProfile(source.id);
+      if(!target){target=normalizeProfile({...source,id:source.id||`profile-${uid()}`},state.profiles.length);state.profiles.push(target);}
+      else{if(source.name)target.name=source.name;if(source.goal)target.goal=source.goal;mergeProfileData(target,{data:source});target.settings={...(target.settings||PROFILE_SETTINGS_DEFAULT),...(source.settings||{})};}
+    });
+    const map=new Map((state.together.checkins||[]).map(x=>[x.id,x]));
+    (incoming.together?.checkins||[]).forEach(x=>{const sig=`${x.member}|${x.date}`;const existing=Array.from(map.values()).find(y=>`${y.member}|${y.date}`===sig);if(existing){existing.minutes=Math.max(existing.minutes,x.minutes);if(!existing.note&&x.note)existing.note=x.note;}else map.set(x.id||uid(),{...x,id:x.id||uid()});});
+    state.together.checkins=Array.from(map.values());
+    state.together.members={...state.together.members,...(incoming.together?.members||{})};
+    if(incoming.together?.lastImport)state.together.lastImport=incoming.together.lastImport;
+  }
+  function importBackup(file){
+    if(!file)return;const reader=new FileReader();reader.onload=()=>{
+      try{
+        const parsed=JSON.parse(String(reader.result||"")),incoming=normalizeState(parsed);
+        if(!incoming.profiles.length)throw new Error("invalid");
+        if(!confirm("اطلاعات فایل پشتیبان به پروفایل‌های فعلی اضافه شود؟ داده‌های موجود پاک نمی‌شوند."))return;
+        mergeFullBackup(incoming);
+        if(!getProfile(state.activeProfileId))state.activeProfileId=state.profiles[0].id;
+        loadProfile(state.activeProfileId);save();renderApp();toast("پشتیبان با حالت ادغامی بازیابی شد؛ اطلاعات فعلی حفظ شدند.");
+      }catch(e){console.error("Backup import failed",e);toast("فایل پشتیبان معتبر نیست یا قابل خواندن نیست.");}
+    };reader.readAsText(file);
+  }
+  function exportTogether(){
+    downloadJSON({app:"ROOZ",format:2,exportedAt:new Date().toISOString(),together:state.together},`rooz-together-${today()}.json`);toast("فایل اشتراک‌گذاری چک‌این‌های همراهان آماده شد.");
+  }
+  function importTogether(file){
+    if(!file)return;const reader=new FileReader();reader.onload=()=>{
+      try{const data=JSON.parse(String(reader.result||""));if(data.app!=="ROOZ"||!data.together?.members||!Array.isArray(data.together.checkins))throw new Error("invalid");
+        if(!confirm("چک‌این‌های همراهان به اطلاعات فعلی اضافه شوند؟"))return;
+        state.together.members={...state.together.members,...data.together.members};
+        const map=new Map(state.together.checkins.map(x=>[x.id,x]));
+        data.together.checkins.forEach(x=>{const id=x.id||uid();const existing=Array.from(map.values()).find(y=>y.member===x.member&&y.date===normalizeDate(x.date));if(existing){existing.minutes=Math.max(existing.minutes,Number(x.minutes)||0);if(!existing.note&&x.note)existing.note=x.note;}else map.set(id,{...x,id,date:normalizeDate(x.date)});});
+        state.together.checkins=Array.from(map.values());
+        state.together.lastImport=jDate(new Date(),{year:"numeric",month:"long",day:"numeric"})+"، "+new Date().toLocaleTimeString("fa-IR",{hour:"2-digit",minute:"2-digit"});
+        save();renderApp();toast("چک‌این‌های همراهان ادغام شدند.");
+      }catch(e){console.error("Companion import failed",e);toast("فایل اشتراک‌گذاری همراهان معتبر نیست.");}
+    };reader.readAsText(file);
+  }
+  function sendBrowserNotification(title,body,tag){
+    if(!state.settings.notificationsEnabled||!("Notification"in window)||Notification.permission!=="granted")return false;
+    try{const n=new Notification(title,{body,tag,renotify:true});n.onclick=()=>{window.focus();n.close();};return true;}
+    catch(e){return false;}
+  }
+  function notifyUser(title,body,tag){
+    const browserSent=sendBrowserNotification(title,body,tag);
+    if(state.settings.inAppRemindersEnabled!==false||!browserSent){
+      showInAppAlert(title,body);
+      playReminderChime();
+      toast(`${title}: ${body}`,4500);
+    }
+    return true;
+  }
+  function triggerStreakNudge(isTest=false){
+    const key=today(),needStudy=sessionsOn(key).length===0,pendingChal=activePendingChallenges(key);
+    const idxKey=`${key}:nudgeIndex`,idx=Number(state.notificationsSent[idxKey]||0);
+    const msg=NUDGE_MESSAGES[idx%NUDGE_MESSAGES.length];
+    const parts=[];
+    if(needStudy)parts.push("یادگیری امروز");
+    if(pendingChal.length)parts.push(`چالش «${pendingChal[0].title}»${pendingChal.length>1?` و ${fa(pendingChal.length-1)} چالش دیگر`:""}`);
+    const title=parts.length?`حفظ استریک 🔥 (${parts.join(" + ")})`:"یادآور دلگرم‌کنندهٔ ROOZ 🔥";
+    notifyUser(title,msg,`rooz-nudge-${Date.now()}`);
+    if(!isTest){
+      state.notificationsSent[`${key}:nudgeLastAt`]=Date.now();
+      state.notificationsSent[idxKey]=idx+1;
+      save();
+      if(view==="dashboard")renderApp();
+    }
+  }
+  function checkReminders(){
+    const now=new Date(),current=now.getHours()*60+now.getMinutes(),key=today(),sent=state.notificationsSent;
+    const toMinutes=t=>{const [h,m]=String(t||"00:00").split(":").map(Number);return (h||0)*60+(m||0);};
+    let changed=false;
+
+    // ۱) یادآوری دوره‌ای استریک یادگیری و چالش‌ها (هر N ساعت تا زمان تکمیل)
+    if(state.settings.streakNudgeEnabled!==false){
+      const needStudy=sessionsOn(key).length===0,pendingChal=activePendingChallenges(key);
+      if(needStudy||pendingChal.length){
+        const startMin=toMinutes(state.settings.streakNudgeStartTime||"10:00");
+        const endMin=toMinutes(state.settings.streakNudgeEndTime||"22:00");
+        if(current>=startMin&&current<=endMin){
+          const intervalMs=Math.max(1,Number(state.settings.streakNudgeIntervalHours)||2)*3600000;
+          const lastAt=Number(sent[`${key}:nudgeLastAt`]||0);
+          if(!lastAt||Date.now()-lastAt>=intervalMs){
+            triggerStreakNudge(false);
+          }
+        }
+      }
+    }
+
+    if(!state.settings.notificationsEnabled&&state.settings.inAppRemindersEnabled===false)return;
+
+    // ۲) یادآوری روتین‌های زمان‌بندی‌شده (با پنجرهٔ ۶۰ دقیقه‌ای تا روی موبایل از دست نرود)
+    scheduled(now).forEach(r=>{
+      if(!r.time||isDone(r.id,key))return;
+      const due=toMinutes(r.time),tag=`${key}:routine:${r.id}`;
+      if(current>=due&&current<=due+60&&!sent[tag]){
+        const title=r.category==="medication"?"یادآوری دارو و مکمل 💊":"یادآوری روتین 🌿";
+        notifyUser(title,`وقت انجام «${r.title}» (${timeFa(r.time)}) رسیده است.`,tag);
+        sent[tag]=true;changed=true;
+      }
+    });
+
+    // ۳) یادآوری روزانهٔ یادگیری
+    const studyKey=`${key}:study`,studyDue=toMinutes(state.settings.studyReminderTime);
+    if(!sessionsOn(key).length&&current>=studyDue&&current<=studyDue+45&&!sent[studyKey]){
+      notifyUser("وقت یادگیریه 📚","چند دقیقه برای یادگیری و رشد خودت وقت بگذار.",studyKey);
+      sent[studyKey]=true;changed=true;
+    }
+
+    // ۴) مرور روتین‌های انجام‌نشده
+    const incompleteKey=`${key}:incomplete`,incompleteDue=toMinutes(state.settings.incompleteReminderTime);
+    const pending=routineStats(key).list.filter(r=>!isDone(r.id,key));
+    if(pending.length&&current>=incompleteDue&&current<=incompleteDue+45&&!sent[incompleteKey]){
+      notifyUser("مرور عادت‌های امروز",`هنوز ${fa(pending.length)} روتین انجام‌نشده داری؛ اگر فرصت داشتی نگاهی به برنامه بینداز.`,incompleteKey);
+      sent[incompleteKey]=true;changed=true;
+    }
+    if(changed)save();
+  }
+  async function requestNotifications(){
+    if(isLocalRestrictedOrigin()){
+      toast("روی فایل محلی/تلگرام کروم اعلان سیستمی را مسدود می‌کند؛ اما یادآوری درون‌برنامه‌ای (صدا و ویبره) فعال است.",4500);
+      state.settings.inAppRemindersEnabled=true;save();renderApp();return;
+    }
+    if(!("Notification"in window)){toast("این مرورگر از اعلان‌های وب پشتیبانی نمی‌کند.");return;}
+    try{const permission=await Notification.requestPermission();
+      if(permission==="granted"){state.settings.notificationsEnabled=true;save();renderApp();toast("اجازهٔ اعلان‌ها فعال شد.");checkReminders();}
+      else{toast(permission==="denied"?"اجازهٔ اعلان در تنظیمات مرورگر مسدود است.":"اجازهٔ اعلان داده نشد.");renderApp();}
+    }catch(e){console.error("Permission request failed",e);toast("امکان فعال‌سازی اعلان وجود ندارد.");}
+  }
+  function handleClick(event){
+    unlockAudio();
+    const calendarDay=event.target.closest("[data-calendar-date]");
+    if(calendarDay){openCalendarModal(calendarDay.dataset.calendarDate);return;}
+    const nav=event.target.closest("[data-view]");if(nav){setView(nav.dataset.view);return;}
+    const b=event.target.closest("[data-action]");if(!b)return;
+    const a=b.dataset.action,id=b.dataset.id,dateKey=b.dataset.date;
+    switch(a){
+      case "toggle-theme":toggleTheme();break;
+      case "toggle-notifications":$("#notificationPopover").hidden=!$("#notificationPopover").hidden;updateNotifications();break;
+      case "close-notifications":$("#notificationPopover").hidden=true;break;
+      case "dismiss-inapp-alert":$("#inAppAlert").hidden=true;break;
+      case "close-calendar-modal":closeCalendarModal();break;
+      case "log-session-for-date":openStudyModal(null,dateKey);break;
+      case "quick-log":setView("learning");if(state.resources.length)openStudyModal(state.resources[0].id);else showResourceForm();break;
+      case "show-resource-form":showResourceForm();break;
+      case "hide-resource-form":if($("#resourceForm"))$("#resourceForm").hidden=true;break;
+      case "edit-resource":showResourceForm(id);break;
+      case "delete-resource":deleteResource(id);break;
+      case "log-session":openStudyModal(id);break;
+      case "hide-inline-session":if($("#inlineSessionForm"))$("#inlineSessionForm").hidden=true;break;
+      case "close-study-modal":$("#studyModal").classList.remove("show");break;
+      case "show-routine-form":showRoutineForm();break;
+      case "hide-routine-form":if($("#routineForm"))$("#routineForm").hidden=true;break;
+      case "edit-routine":showRoutineForm(id);break;
+      case "delete-routine":deleteRoutine(id);break;
+      case "delete-session":deleteSession(id);break;
+      case "delete-daily-task":deleteDailyTask(id,dateKey||today());break;
+      case "move-daily-task-tomorrow":moveDailyTask(id,dateKey||today(),keyOf(plusDays(fromKey(dateKey||today()),1)),"فردا");break;
+      case "move-daily-task-today":moveDailyTask(id,dateKey,today(),"امروز");break;
+      case "test-streak-nudge":triggerStreakNudge(true);break;
+      case "calendar-prev":calendarCursor.month--;if(calendarCursor.month<1){calendarCursor.month=12;calendarCursor.year--;}selectedDate=keyOf(monthStart(calendarCursor.year,calendarCursor.month));renderApp();break;
+      case "calendar-next":calendarCursor.month++;if(calendarCursor.month>12){calendarCursor.month=1;calendarCursor.year++;}selectedDate=keyOf(monthStart(calendarCursor.year,calendarCursor.month));renderApp();break;
+      case "calendar-today":calendarCursor=jParts(new Date());selectedDate=today();renderApp();openCalendarModal(today());break;
+      case "delete-goal":state.goals=state.goals.filter(x=>x.id!==id);save();renderApp();toast("هدف حذف شد.");break;
+      case "delete-challenge":state.challenges=state.challenges.filter(x=>x.id!==id);save();renderApp();toast("چالش حذف شد.");break;
+      case "challenge-check":{const c=state.challenges.find(x=>x.id===id);if(c&&!c.checkins.includes(today())){c.checkins.push(today());save();renderApp();toast("روز امروز برای چالش ثبت شد؛ آفرین! 🔥");}break;}
+      case "request-notifications":requestNotifications();break;
+      case "export-data":exportBackup();break;
+      case "import-trigger":$("#importFile").click();break;
+      case "export-profile":exportProfile();break;
+      case "import-profile-trigger":$("#profileImportFile").click();break;
+      case "export-together":exportTogether();break;
+      case "import-together":$("#togetherFile").click();break;
+      case "clear-data":if(confirm("همهٔ پروفایل‌ها، منابع، روتین‌ها و تاریخچه برای همیشه از این مرورگر پاک شوند؟ این کار قابل بازگشت نیست.")){state=normalizeState(DEFAULT);state.profiles=[{...emptyPersonal(),id:`profile-${uid()}`,name:"پروفایل من",goal:"",createdAt:new Date().toISOString()}];state.activeProfileId=state.profiles[0].id;loadProfile(state.activeProfileId);save();calendarCursor=jParts(new Date());selectedDate=today();closeCalendarModal();renderApp();toast("اطلاعات برنامه پاک شد.");}break;
+    }
+  }
+  function handleSubmit(event){
+    const form=event.target;if(!form.matches("form"))return;
+    if(form.dataset.dailyForm==="true"){event.preventDefault();saveDailyTask(form);return;}
+    const ids=["resourceForm","inlineSessionForm","sessionForm","routineForm","journalForm","settingsForm","goalForm","challengeForm","membersForm","checkinForm","profileMetaForm","newProfileForm"];
+    if(!ids.includes(form.id))return;event.preventDefault();
+    switch(form.id){
+      case "resourceForm":saveResource(form);break;
+      case "inlineSessionForm":saveSession(form,false);break;
+      case "sessionForm":saveSession(form,true);break;
+      case "routineForm":saveRoutine(form);break;
+      case "journalForm":saveJournal(form);break;
+      case "settingsForm":saveSettings(form);break;
+      case "goalForm":saveGoal(form);break;
+      case "challengeForm":saveChallenge(form);break;
+      case "membersForm":saveMembers(form);break;
+      case "checkinForm":saveCheckin(form);break;
+      case "profileMetaForm":saveProfileMeta(form);break;
+      case "newProfileForm":createProfile(form);break;
+    }
+  }
+  function handleChange(event){
+    const t=event.target;
+    if(t.matches('[data-action="toggle-routine"]'))toggleRoutine(t.dataset.id,t.checked,t.dataset.date||today());
+    if(t.matches('[data-action="toggle-daily-task"]'))toggleDailyTask(t.dataset.id,t.dataset.date||today(),t.checked);
+    if(t.matches('[data-action="toggle-challenge-date"]'))toggleChallengeDate(t.dataset.id,t.dataset.date||today(),t.checked);
+    if(t.id==="sessionResource")updateSessionUnitLabel();
+    if(t.id==="importFile"){importBackup(t.files?.[0]);t.value="";}
+    if(t.id==="profileImportFile"){importProfile(t.files?.[0]);t.value="";}
+    if(t.id==="togetherFile"){importTogether(t.files?.[0]);t.value="";}
+    if(t.id==="activeProfileSelect"){switchProfile(t.value);}
+  }
+  document.addEventListener("pointerdown",unlockAudio,{once:true});
+  document.addEventListener("click",handleClick);
+  document.addEventListener("submit",handleSubmit);
+  document.addEventListener("change",handleChange);
+  $("#studyModal").addEventListener("click",e=>{if(e.target.id==="studyModal")$("#studyModal").classList.remove("show");});
+  $("#calendarDayModal").addEventListener("click",e=>{if(e.target.id==="calendarDayModal")closeCalendarModal();});
+  updateTheme();renderApp();checkReminders();
+  window.setInterval(checkReminders,30000);
+  document.addEventListener("visibilitychange",()=>{if(!document.hidden)checkReminders();});
+})();
+</script>
+</body>
+</html>
